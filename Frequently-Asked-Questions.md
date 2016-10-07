@@ -21,7 +21,7 @@ A. A. Project Lightwave is an open source project comprised of enterprise-grade,
 A. You can download the latest Project Lightwave binaries and documentation including the [Getting Started Guide](https://vmware.github.io/lightwave). Project Lightwave has been validated with Project Photon and should work with most Linux container run time hosts. 
 
 ## Q. What kind of support comes with Project Lightwave?
-A. Project Lightwave is a technology preview and it is supported through community efforts and direct developer engagement in the communities. Potential users of Project Lightwave should start with the [Photon microsite](http://vmware.com/lightwave).
+A. Project Lightwave is a technology preview and it is supported through community efforts and direct developer engagement in the communities. Potential users of Project Lightwave should start with the [Photon microsite](http://www.vmware.com/lightwave.html).
 
 Developers who might want the source code, including those interested in making contributions, should visit the [Project Lightwave Github repository](https://github.com/vmware/lightwave). 
 
