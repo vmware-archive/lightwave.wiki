@@ -1,2 +1,0 @@
-I know here may not the correct place to ask question. But don't know the mail list.
-I want to have a try to create a web app to use lightwave to do user authentication. Any doc or resource to help me? Appreciate it.
