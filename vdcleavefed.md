@@ -1,16 +1,18 @@
 # Lightwave Directory Command-line Tools
 
-## NAME
+## vdcleavefed
+
+### NAME
 
     vdcleavefed - remove a Lightwave Directory instance from the federation
 
-## SYNOPSIS
+### SYNOPSIS
 
     vdcleavefed [ -h <server name in FQDN> ]
                 -u <administrator user name>
                 [-w <administrator password>]
 
-## DESCRIPTION
+### DESCRIPTION
 
     vdcleavefed removes a Lightwave Partner server from the federation.
 
@@ -30,10 +32,10 @@
 
     This command must be executed on a Lightwave server instance
 
-## EXIT_STATUS
+### EXIT_STATUS
 
     vdcleavefed exits with 0 on success and >0 on failure
 
-## EXAMPLES
+### EXAMPLES
 
     vdcleavefed -h eng-web-2.mydomain.com -u administrator
