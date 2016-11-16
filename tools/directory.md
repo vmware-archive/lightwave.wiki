@@ -1,4 +1,4 @@
-## Lightwave Directory Command-line Tools
+# Lightwave Directory Command-line Tools
 
 * [/opt/vmware/bin/unix_srp](https://github.com/vmware/lightwave/wiki/tools/unix_srp.md)
 * [/opt/vmware/bin/vdcaclmgr](https://github.com/vmware/lightwave/wiki/tools/vdcaclmgr.md)
