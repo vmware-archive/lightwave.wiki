@@ -4,7 +4,7 @@
 * [vdcaclmgr](tools/vdcaclmgr.md)
 * [vdcadmintool](tools/vdcadmintool.md)
 * [vdcbackup](tools/vdcbackup.md)
-* [vdcleavefed](tools/vdcleavefed)
+* [vdcleavefed](vdcleavefed)
 * [vdcmetric](tools/vdcmetric.md)
 * [vdcpass](tools/vdcpass.md)
 * [vdcrepadmin](tools/vdcrepadmin.md)
