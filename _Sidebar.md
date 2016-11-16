@@ -17,7 +17,7 @@
       - [Join](https://github.com/vmware/lightwave/wiki/configuration/join.md)
       - [Leave](https://github.com/vmware/lightwave/wiki/configuration/leave.md)
   - [Tools](https://github.com/vmware/lightwave/wiki/tools.md)
-    - [Directory](https://github.com/vmware/lightwave/wiki/tools/Directory.md)
+    - [Directory](https://github.com/vmware/lightwave/wiki/Directory-Tools.md)
     - [DNS](https://github.com/vmware/lightwave/wiki/tools/dns.md)
     - [CA](https://github.com/vmware/lightwave/wiki/tools/ca.md)
     - [STS](https://github.com/vmware/lightwave/wiki/tools/sts.md)
