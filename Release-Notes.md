@@ -1,0 +1,13 @@
+## Enhancements
+
+* Lightwave 1.0 GA
+
+This release supports three replicated Lightwave containers deployment and upgrade with host networking.
+
+* Lightwave 1.0.1 Patch
+
+This release allows three replicated Lightwave containers working behind load-balancer for high availability. The Lightwave UI is only accessible via LB. The Lightwave containers are deployed with host networking. 
+
+* Lightwave 1.0.2 Patch
+
+We extend the container deployment to not only supporting host networking but also bridged networks.

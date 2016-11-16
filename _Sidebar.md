@@ -1,4 +1,5 @@
 - [Home](Home)
+  - [Release Notes](https://github.com/vmware/lightwave/wiki/Release-Notes)
   - [FAQ](https://github.com/vmware/lightwave/wiki/Frequently-Asked-Questions)
   - [Build Lightwave](https://github.com/vmware/lightwave/blob/dev/BUILD.MD)
   - [Components](https://github.com/vmware/lightwave/wiki/components.md)
