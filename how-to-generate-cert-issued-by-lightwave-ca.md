@@ -7,8 +7,8 @@
 	  Command:
 
         /opt/vmware/bin/certool --genkey  
-								--privkey=\<path to private key\>  
-								--pubkey=\<path to public key\>
+								--privkey=<path to private key>  
+								--pubkey=<path to public key>
 
     Example:
 
@@ -40,12 +40,12 @@
     Command:
 
 		/opt/vmware/bin/certool --gencert  
-								--config=\<path to CSR config file\>  
-								--privkey=\<path to private key\>  
-								--cert=\<path to generated cert file\>  
-								--server=\<IP Address/FQDN of Lightwave CA\>  
-								--srp-upn=\<User Principal Name in Lightwave Directory\>
-								--srp-pwd=\<password\>
+								--config=<path to CSR config file>  
+								--privkey=<path to private key>  
+								--cert=<path to generated cert file>  
+								--server=<IP Address/FQDN of Lightwave CA>  
+								--srp-upn=<User Principal Name in Lightwave Directory>
+								--srp-pwd=<password>
 
     Example:
 
