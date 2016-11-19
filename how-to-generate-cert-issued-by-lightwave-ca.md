@@ -47,6 +47,8 @@
 								--srp-upn=<User Principal Name in Lightwave Directory>
 								--srp-pwd=<password>
 
+		Note: The Lightwave User must be part of the "CAAdmins" Lightwave group.
+
     Example:
 
 			/opt/vmware/bin/certool --gencert  
