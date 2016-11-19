@@ -22,4 +22,4 @@
     - [CA](https://github.com/vmware/lightwave/wiki/Tools-CA.md)
     - [STS](https://github.com/vmware/lightwave/wiki/Tools-STS.md)
     - [Keystore](https://github.com/vmware/lightwave/wiki/Tools-KeyStore.md)
-  - [HOW-TO](https://github.com/vmware/lightwave/wiki/HowTo.md)
+  - [HOW-TO](https://github.com/vmware/lightwave/wiki/HowTo)
