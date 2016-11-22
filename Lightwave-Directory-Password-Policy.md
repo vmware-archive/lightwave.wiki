@@ -21,7 +21,7 @@
 ### Password special character set
 
 |#|Character|
-|-|-|
+|-|:-------:|
 |1|'~'|
 |2|'!'|
 |3|'@'|
@@ -36,7 +36,7 @@
 |13|'+'|
 |14|'='|
 |15|'`'|
-|16|'|'|
+|16|'&#124;'|
 |17|'\\'|
 |18|'('|
 |19|')'|
@@ -68,18 +68,21 @@
 
 Password policy objects can be searched in Lightwave Directory (on a Lightwave Domain Controller) as follows:
 
-  $> ldapsearch -h localhost -p 389 -x -D "cn=Administrator,cn=Users,dc=photon,dc=local" -W -b "" -s subtree "objectclass=vmwPasswordPolicy"
-  dn: cn=password and lockout policy,dc=photon,dc=local
-  vmwPasswordProhibitedPreviousCount: 5
-  vmwPasswordLifetimeDays: 90
-  vmwPasswordMaxLength: 20
-  vmwPasswordMinLength: 5
-  vmwPasswordMinAlphabeticCount: 2
-  vmwPasswordMinUpperCaseCount: 1
-  vmwPasswordMinLowerCaseCount: 1
-  vmwPasswordMinNumericCount: 1
-  vmwPasswordMinSpecialCharCount: 1
-  vmwPasswordMaxIdenticalAdjacentChars: 3
-  vmwPasswordChangeMaxFailedAttempts: 5
-  vmwPasswordChangeFailedAttemptIntervalSec: 180
-  vmwPasswordChangeAutoUnlockIntervalSec: 300
+    $> ldapsearch -h localhost -p 389 -x -D "cn=Administrator,cn=Users,dc=photon,dc=local" -W -b "" -s subtree "objectclass=vmwPasswordPolicy"
+
+
+
+    dn: cn=password and lockout policy,dc=photon,dc=local
+    vmwPasswordProhibitedPreviousCount: 5
+    vmwPasswordLifetimeDays: 90
+    vmwPasswordMaxLength: 20
+    vmwPasswordMinLength: 5
+    vmwPasswordMinAlphabeticCount: 2
+    vmwPasswordMinUpperCaseCount: 1
+    vmwPasswordMinLowerCaseCount: 1
+    vmwPasswordMinNumericCount: 1
+    vmwPasswordMinSpecialCharCount: 1
+    vmwPasswordMaxIdenticalAdjacentChars: 3
+    vmwPasswordChangeMaxFailedAttempts: 5
+    vmwPasswordChangeFailedAttemptIntervalSec: 180
+    vmwPasswordChangeAutoUnlockIntervalSec: 300
