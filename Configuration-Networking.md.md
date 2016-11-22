@@ -14,13 +14,15 @@ vmDomainName=yourdomain.com
 
 Your *.network file should look something like:
 
-[Network]
-DNS=203.0.113.1
-Domains=yourdomain.com
+    [Network]
+    DNS=203.0.113.1
+    Domains=yourdomain.com
+
 If you're dealing with a DHCP server, some additional options may be needed, in a new [DHCP] section at the bottom of the *.network file:
-[DHCP]
-UseHostname=false
-UseDNS=false
+
+    [DHCP]
+    UseHostname=false
+    UseDNS=false
 
 You can then add a forwarder to your old DNS server:
 * /opt/vmware/bin/vmdns-cli add-forwarder <DNS server to forward to> --server <lightwave DNS IP> --username administrator --domain yourdomain.com --password <password
