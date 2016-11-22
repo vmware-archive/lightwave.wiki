@@ -9,7 +9,7 @@
     - [STS](https://github.com/vmware/lightwave/wiki/Components-STS.md)
     - [Keystore](https://github.com/vmware/lightwave/wiki/Components-KeyStore.md)
     - [UI](https://github.com/vmware/lightwave/wiki/Components-UI.md)
-  - [Configuration]
+  - Configuration
     - [Install](https://github.com/vmware/lightwave/wiki/Install.md)
     - [Server](https://github.com/vmware/lightwave/wiki/Configuration-Server.md)
       - [Promote](https://github.com/vmware/lightwave/wiki/Configuration-Server-Promote.md)
