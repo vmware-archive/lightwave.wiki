@@ -11,7 +11,6 @@
 3. Make sure your Photon machine - whether for the client role or the server role - has a valid hostname
     * "hostname" should return the short name (e.g. dc01
     * "hostname -f" should return FQDN (e.g. dc01.yourdomain.com). 
-
 You can set the hostname via 
     * hostnamectl set-hostname dc01
     * hostnamectl set-hostname --static dc01
