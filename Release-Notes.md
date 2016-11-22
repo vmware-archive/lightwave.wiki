@@ -10,4 +10,4 @@ This release allows three replicated Lightwave containers working behind load-ba
 
 * Lightwave 1.0.2 Patch
 
-We extend the container deployment to not only supporting host networking but also bridged networks.
+We extend the container deployment to not only support host networking but also bridged networks.
