@@ -1,7 +1,7 @@
 # Prepare a photon VM
 
-1. Full install from Photon 1.0 GA iso Published publicly on Binary at https://bintray.com/artifact/download/vmware/photon/photon-1.0-13c08b6.iso 
-    1.1 If you need to disable the firewall "iptables -P INPUT ACCEPT"
+* Full install from Photon 1.0 GA iso Published publicly on Binary at https://bintray.com/artifact/download/vmware/photon/photon-1.0-13c08b6.iso 
+    ** If you need to disable the firewall "iptables -P INPUT ACCEPT"
 
 2. Enable SSH for root
     2.1 vim /etc/ssh/sshd_config
