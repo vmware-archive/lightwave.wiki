@@ -12,7 +12,7 @@
   - Configuration
     - [Install](https://github.com/vmware/lightwave/wiki/Install)
     - [Server](https://github.com/vmware/lightwave/wiki/Configuration-Server.md)
-      - [Promote](https://github.com/vmware/lightwave/wiki/Configuration-Server-Promote.md)
+      - [Promote](https://github.com/vmware/lightwave/wiki/Configuration-Server-Promote)
       - [Demote](https://github.com/vmware/lightwave/wiki/Configuration-Server-Demote.md)
     - [Client](https://github.com/vmware/lightwave/wiki/Configuration-Client.md)
       - [Join](https://github.com/vmware/lightwave/wiki/Configuration-Client-join)
