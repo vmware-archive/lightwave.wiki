@@ -33,7 +33,7 @@ Install the server binaries.
 Install the server binaries.
     * tdnf install -y vmware-lightwave-clients
 
-## Install RPM and dependencies
+### Install RPM and dependencies
 If you need to manually install an sandbox or beta build that came in the form of *.rpm files, follow these steps.
 * tdnf install -y likewise-open
 * tdnf install -y apache-tomcat
@@ -46,7 +46,7 @@ If you need to manually install an sandbox or beta build that came in the form o
 * rpm -i *.rpm
 (the above will install all rpms for the client, server or developer role - see below for individual RPM install instructions)
 
-### For server:
+#### For server:
 * rpm -i vmware-directory-client-*.rpm
 * rpm -i vmware-directory-6*.rpm
 * rpm -i vmware-dns-client-*.rpm
@@ -59,7 +59,7 @@ If you need to manually install an sandbox or beta build that came in the form o
 * rpm -i vmware-sts-6*.rpm
 * rpm -i vmware-ic-config-*.rpm
 
-### For client only:
+#### For client only:
 * rpm -i vmware-directory-client-*.rpm
 * rpm -i vmware-dns-client-*.rpm
 * rpm -i vmware-afd-client-*.rpm
