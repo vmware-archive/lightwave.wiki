@@ -1,12 +1,12 @@
 # Prepare a photon VM
 
 1. Full install from Photon 1.0 GA iso Published publicly on Binary at https://bintray.com/artifact/download/vmware/photon/photon-1.0-13c08b6.iso 
-1.1 If you need to disable the firewall "iptables -P INPUT ACCEPT"
+    1.1 If you need to disable the firewall "iptables -P INPUT ACCEPT"
 
 2. Enable SSH for root
-* vim /etc/ssh/sshd_config
-*add or uncomment the line “PermitRootLogin yes” to allow ssh logins
-*systemctl restart sshd
+    2.1 vim /etc/ssh/sshd_config
+    2.2 add or uncomment the line “PermitRootLogin yes” to allow ssh logins
+    2.3 systemctl restart sshd
 
 3. Make sure your Photon machine - whether for the client role or the server role - has a valid hostname
 "hostname" should return the short name (e.g. dc01) and "hostname -f" should return FQDN (e.g. dc01.yourdomain.com)
