@@ -20,8 +20,8 @@
 
 ### Password special character set
 
-|#|Character
-|-|:-------:
+| # |Character
+|---|:-------:
 |1|'~'
 |2|'!'
 |3|'@'
