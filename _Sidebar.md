@@ -10,7 +10,7 @@
     - [Keystore](https://github.com/vmware/lightwave/wiki/Components-KeyStore.md)
     - [UI](https://github.com/vmware/lightwave/wiki/Components-UI.md)
   - Configuration
-    - [Install](https://github.com/vmware/lightwave/wiki/Install.md)
+    - [Install](https://github.com/vmware/lightwave/wiki/Install)
     - [Server](https://github.com/vmware/lightwave/wiki/Configuration-Server.md)
       - [Promote](https://github.com/vmware/lightwave/wiki/Configuration-Server-Promote.md)
       - [Demote](https://github.com/vmware/lightwave/wiki/Configuration-Server-Demote.md)
