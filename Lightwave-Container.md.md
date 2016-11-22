@@ -2,6 +2,6 @@ Lightwave releases container images that allows simple/transparent deployment. L
 
 We also support lightwave container upgrade by separating business/data logic so that we can upgrade from one version to another without losing important service data.
 
-## Lightwave Container [Installation] (https://github.com/vmware/lightwave/blob/dev/STS-CONTAINER-DEPLOYMENT.md)
+## Lightwave Container [Installation] (Host networking) (https://github.com/vmware/lightwave/blob/dev/STS-CONTAINER-DEPLOYMENT.md)
 
-## Lightwave Container [Upgrade] (https://github.com/vmware/lightwave/blob/dev/STS-CONTAINER-UPGRADE-BACKUP-RESTORE.md)
+## Lightwave Container [Upgrade] (Host networking) (https://github.com/vmware/lightwave/blob/dev/STS-CONTAINER-UPGRADE-BACKUP-RESTORE.md)
