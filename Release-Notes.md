@@ -2,6 +2,7 @@
 
 ### Lightwave 1.0 GA
 
+* One of the highlight of our 1.0 GA release is our web-based lightwave UI ([README] (https://github.com/vmware/lightwave/blob/dev/vmidentity/lightwaveui/README.md). It really brings everything together allowing easy configuration once you have a promoted lightwave server up and running. 
 * This release supports three replicated Lightwave containers deployment and upgrade with host networking.
 
 ### Lightwave 1.0.1 Patch
