@@ -6,7 +6,7 @@
     - [Directory](https://github.com/vmware/lightwave/wiki/Components-Directory.md)
     - [DNS](https://github.com/vmware/lightwave/wiki/Component-Dns.md)
     - [CA](https://github.com/vmware/lightwave/wiki/Components-CA.md)
-    - [STS](https://github.com/vmware/lightwave/wiki/Components-STS.md)
+    - [STS](https://github.com/vmware/lightwave/wiki/Components-STS)
     - [Keystore](https://github.com/vmware/lightwave/wiki/Components-KeyStore.md)
     - [UI](https://github.com/vmware/lightwave/wiki/Components-UI.md)
   - Configuration
