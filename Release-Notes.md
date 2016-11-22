@@ -12,3 +12,4 @@
 
 * We extend the container deployment to not only support host networking but also bridged networks.
 * Enhancement in domain leave to allow force leave even when domain controller is offline.
+* Service dependency fix to allow lightwave container be more resilient against abrupt host shutdown/reboot etc.
