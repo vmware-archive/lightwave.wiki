@@ -18,7 +18,7 @@
       - [Join](https://github.com/vmware/lightwave/wiki/Configuration-Client-join.md)
       - [Leave](https://github.com/vmware/lightwave/wiki/Configuration-Client-Leave.md)
     - [Networking](https://github.com/vmware/lightwave/wiki/Configuration-Networking.md)
-    - [Lightwave Container](https://github.com/vmware/lightwave/wiki/Lightwave-Container.md)
+    - [Lightwave Container](https://github.com/vmware/lightwave/wiki/Lightwave-Container)
   - [Tools](Tools)
     - [Directory](https://github.com/vmware/lightwave/wiki/Directory-Tools)
     - [DNS](https://github.com/vmware/lightwave/wiki/Tools-Dns.md)
