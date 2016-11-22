@@ -15,7 +15,7 @@
       - [Promote](https://github.com/vmware/lightwave/wiki/Configuration-Server-Promote.md)
       - [Demote](https://github.com/vmware/lightwave/wiki/Configuration-Server-Demote.md)
     - [Client](https://github.com/vmware/lightwave/wiki/Configuration-Client.md)
-      - [Join](https://github.com/vmware/lightwave/wiki/Configuration-Client-join.md)
+      - [Join](https://github.com/vmware/lightwave/wiki/Configuration-Client-join)
       - [Leave](https://github.com/vmware/lightwave/wiki/Configuration-Client-Leave.md)
     - [Networking](https://github.com/vmware/lightwave/wiki/Configuration-Networking.md)
     - [Lightwave Container](https://github.com/vmware/lightwave/wiki/Lightwave-Container)
