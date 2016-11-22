@@ -2,9 +2,9 @@ Lightwave releases container images that allows simple/transparent deployment. L
 
 We also support lightwave container upgrade by separating business/data logic so that we can upgrade from one version to another without losing important service data.
 
-## Lightwave Container (Host networking) [Installation]  (https://github.com/vmware/lightwave/blob/dev/STS-CONTAINER-DEPLOYMENT.md)
+## Lightwave Container [Installation]  (https://github.com/vmware/lightwave/blob/dev/STS-CONTAINER-DEPLOYMENT.md)
 
-Example shell script for promoting a docker container (single node)
+Example shell script for promoting a docker container (single node with host networking)
  See example code
     
     #!/bin/bash
@@ -41,5 +41,7 @@ Example shell script for promoting a docker container (single node)
                 -v $LIGHTWAVE_CONFIG_DIR:/var/lib/vmware/config \
                 vmware/lightwave-sts
 
+Example shell script for promoting a docker container (single node with bridged networking)
+
     
-## Lightwave Container (Host networking) [Upgrade]  (https://github.com/vmware/lightwave/blob/dev/STS-     CONTAINER-UPGRADE-BACKUP-RESTORE.md)
+## Lightwave Container [Upgrade]  (https://github.com/vmware/lightwave/blob/dev/STS-     CONTAINER-UPGRADE-BACKUP-RESTORE.md)
