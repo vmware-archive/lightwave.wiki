@@ -3,7 +3,7 @@
   - [FAQ](https://github.com/vmware/lightwave/wiki/Frequently-Asked-Questions)
   - [Build Lightwave](https://github.com/vmware/lightwave/blob/dev/BUILD.MD)
   - [Components](https://github.com/vmware/lightwave/wiki/Components.md)
-    - [Directory](https://github.com/vmware/lightwave/wiki/Components-Directory)
+    - [Directory](https://github.com/vmware/lightwave/wiki/Component-Directory)
     - [DNS](https://github.com/vmware/lightwave/wiki/Component-Dns)
     - [CA](https://github.com/vmware/lightwave/wiki/Components-CA)
     - [STS](https://github.com/vmware/lightwave/wiki/Components-STS)
