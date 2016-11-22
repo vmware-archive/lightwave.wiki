@@ -27,11 +27,11 @@ First make sure your package cache is up to date.
 
 ## Server
 Install the server binaries.
-tdnf install -y vmware-lightwave-server
+    * tdnf install -y vmware-lightwave-server
 
 ## Client
 Install the server binaries.
-tdnf install -y vmware-lightwave-clients
+    * tdnf install -y vmware-lightwave-clients
 
 ## Install RPM and dependencies
 If you need to manually install an sandbox or beta build that came in the form of *.rpm files, follow these steps.
