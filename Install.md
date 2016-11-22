@@ -1,4 +1,4 @@
-# Prepare a photon VM
+## Prepare a photon VM
 
 1. Full install from Photon 1.0 GA iso Published publicly on Binary at https://bintray.com/artifact/download/vmware/photon/photon-1.0-13c08b6.iso 
     * If you need to disable the firewall "iptables -P INPUT ACCEPT"
@@ -19,7 +19,7 @@
     * This is the most common reason for setup failures and is part of the Photon VM configuration. The steps below assume you've correctly configured your VM for your particular network scenario. See http://www.linuxfromscratch.org/lfs/view/systemd/chapter07/network.html
 
 
-# TDNF Install
+## TDNF Install
 This is the simplest way to install the dependencies, but will only work for released versions. Please ensure your Photon machine's network state is good (the machines can ping each others hostname and can also access outside addresses like bintray.com).
 
 1. First make sure your package cache is up to date.
