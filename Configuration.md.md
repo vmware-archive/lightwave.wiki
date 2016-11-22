@@ -35,34 +35,35 @@ Install the server binaries.
 
 ## Install RPM and dependencies
 If you need to manually install an sandbox or beta build that came in the form of *.rpm files, follow these steps.
-tdnf install -y likewise-open
-tdnf install -y apache-tomcat
-tdnf install -y commons-daemon
-(the tomcat and apache commons are needed for server role's Java SSO components)
+* tdnf install -y likewise-open
+* tdnf install -y apache-tomcat
+* tdnf install -y commons-daemon (the tomcat and apache commons are needed for server role's Java SSO components)
 
-curl -o lw.zip http://lightwave-jenkins.pslabs.eng.vmware.com:8080/job/Lightwave-Github-Master/lastSuccessfulBuild/artifact/output/*zip*/output.zip
-unzip lw.zip
-cd output
+* curl -o lw.zip http://lightwave-jenkins.pslabs.eng.vmware.com:8080/job/Lightwave-Github-Master/lastSuccessfulBuild/artifact/output/*zip*/output.zip
+* unzip lw.zip
+* cd output
 
-rpm -i *.rpm
+* rpm -i *.rpm
 (the above will install all rpms for the client, server or developer role - see below for individual RPM install instructions)
-For server:
-rpm -i vmware-directory-client-*.rpm
-rpm -i vmware-directory-6*.rpm
-rpm -i vmware-dns-client-*.rpm
-rpm -i vmware-dns-6*.rpm
-rpm -i vmware-afd-client-*.rpm
-rpm -i vmware-afd-6*.rpm
-rpm -i vmware-ca-client-*.rpm
-rpm -i vmware-ca-6*.rpm
-rpm -i vmware-sts-client-*.rpm
-rpm -i vmware-sts-6*.rpm
-vmware-ic-config-*.rpm
-For client only:
-rpm -i vmware-directory-client-*.rpm
-rpm -i vmware-dns-client-*.rpm
-rpm -i vmware-afd-client-*.rpm
-rpm -i vmware-afd-6*.rpm
-rpm -i vmware-ca-client-*.rpm
-rpm -i vmware-sts-client-*.rpm
-rpm -i vmware-ic-config-*.rpm
+
+### For server:
+* rpm -i vmware-directory-client-*.rpm
+* rpm -i vmware-directory-6*.rpm
+* rpm -i vmware-dns-client-*.rpm
+* rpm -i vmware-dns-6*.rpm
+* rpm -i vmware-afd-client-*.rpm
+* rpm -i vmware-afd-6*.rpm
+* rpm -i vmware-ca-client-*.rpm
+* rpm -i vmware-ca-6*.rpm
+* rpm -i vmware-sts-client-*.rpm
+* rpm -i vmware-sts-6*.rpm
+* rpm -i vmware-ic-config-*.rpm
+
+### For client only:
+* rpm -i vmware-directory-client-*.rpm
+* rpm -i vmware-dns-client-*.rpm
+* rpm -i vmware-afd-client-*.rpm
+* rpm -i vmware-afd-6*.rpm
+* rpm -i vmware-ca-client-*.rpm
+* rpm -i vmware-sts-client-*.rpm
+* rpm -i vmware-ic-config-*.rpm
