@@ -1,7 +1,8 @@
 Note: before running promotion, make sure your server has a valid FQDN for a hostname. That is "hostname -f" should return "machine.domain.name" while "hostname" should return just  "machine".
-root@photon-server[ ~ ]# hostname
+
+* root@photon-server[ ~ ]# hostname
 photon-server
-root@photon-server[ ~ ]# hostname -f
+* root@photon-server[ ~ ]# hostname -f
 photon-server.yourdomain.com
 If this isn't working try adding a similar line to your /etc/hosts file:
  
