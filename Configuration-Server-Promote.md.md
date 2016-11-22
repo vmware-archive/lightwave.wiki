@@ -4,6 +4,7 @@ Note: before running promotion, make sure your server has a valid FQDN for a hos
 photon-server
 * root@photon-server[ ~ ]# hostname -f
 photon-server.yourdomain.com
+
 If this isn't working try adding a similar line to your /etc/hosts file:
  
 203.0.113.1   photon-server.yourdomain.com photon-server
