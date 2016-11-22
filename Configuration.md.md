@@ -22,7 +22,7 @@
 # TDNF Install
 This is the simplest way to install the dependencies, but will only work for released versions. Please ensure your Photon machine's network state is good (the machines can ping each others hostname and can also access outside addresses like bintray.com).
 
-1. First make sure your package cache is up to date.
+First make sure your package cache is up to date.
     * tdnf makecache
 
 ## Server
