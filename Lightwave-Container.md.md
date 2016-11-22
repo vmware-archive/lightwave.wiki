@@ -41,4 +41,5 @@ Example shell script for promoting a docker container (single node)
                 -v $LIGHTWAVE_CONFIG_DIR:/var/lib/vmware/config \
                 vmware/lightwave-sts
 
-    ## Lightwave Container (Host networking) [Upgrade]  (https://github.com/vmware/lightwave/blob/dev/STS-     CONTAINER-UPGRADE-BACKUP-RESTORE.md)
+    
+## Lightwave Container (Host networking) [Upgrade]  (https://github.com/vmware/lightwave/blob/dev/STS-     CONTAINER-UPGRADE-BACKUP-RESTORE.md)
