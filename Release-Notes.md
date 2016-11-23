@@ -26,4 +26,6 @@
     3. Place "lightwave-ui-oidc.xml" (from step 1) into "/opt/vmware/share/config/lightwave-ui-oidc.xml” and "/opt/vmware/vmware-sts/webapps/ROOT/index.jsp". _**i.e.**_ "Docker cp index.jsp \<container-name\>:/opt/vmware/vmware-sts/webapps/ROOT/index.jsp"
 
     4. Check for UI functionality.
+
+* Lightwave UI is only tested with local users/groups (which live in lightwave directory), integration with Active Directory is coming up shortly.
  
