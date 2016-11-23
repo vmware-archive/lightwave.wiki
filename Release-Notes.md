@@ -21,8 +21,8 @@
 
 * It is known that after lightwave container is upgraded, for instance, from 1.0.1 to 1.0.2, lightwave UI stops working. Please follow the steps to upgrade lightwave container.
 
-+ 1. Backup "lightwave-ui-oidc.xml" before upgrade
-+ 2. Perform the upgrade on all the containers.
-+ 3. Place "lightwave-ui-oidc.xml" (from step 1) into "/opt/vmware/share/config/lightwave-ui-oidc.xml”
-+ 4. Check for UI functionality
+    + 1. Backup "lightwave-ui-oidc.xml" before upgrade
+    + 2. Perform the upgrade on all the containers.
+    + 3. Place "lightwave-ui-oidc.xml" (from step 1) into "/opt/vmware/share/config/lightwave-ui-oidc.xml”
+    + 4. Check for UI functionality
  
