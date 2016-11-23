@@ -14,3 +14,15 @@
 * We extend the container deployment to not only support host networking but also bridged networks.
 * Enhancement in domain leave to allow force leave even when domain controller is offline.
 * Service dependency fix to allow lightwave container be more resilient against abrupt host shutdown/reboot etc.
+
+## Known Issues
+
+### Lightwave 1.0.2 Patch
+
+* It is known that after lightwave container is upgraded, for instance, from 1.0.1 to 1.0.2, lightwave UI stops working. Please follow the steps to upgrade lightwave container.
+
+    1) Backup lightwave-ui-oidc.xml before upgrade
+    2) Perform the upgrade on all the containers.
+    3) Need to put the lightwave-ui-oidc.xml (from step 1) into "/opt/vmware/share/config/lightwave-ui-oidc.xml”
+    4) Check for UI functionality
+ 
