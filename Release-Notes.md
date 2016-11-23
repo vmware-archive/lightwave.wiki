@@ -23,6 +23,7 @@
 
     - Backup lightwave-ui-oidc.xml before upgrade
     - Perform the upgrade on all the containers.
-    - Need to put the lightwave-ui-oidc.xml (from step 1) into "/opt/vmware/share/config/lightwave-ui-oidc.xml”
+    - Need to put the lightwave-ui-oidc.xml (from step 1) into 
+            "/opt/vmware/share/config/lightwave-ui-oidc.xml”
     - Check for UI functionality
  
