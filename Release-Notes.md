@@ -17,9 +17,7 @@
 
 ## Known Issues
 
-### Lightwave 1.0.2 Patch
-
-* It is known that after lightwave container is upgraded, for instance, from 1.0.1 to 1.0.2, lightwave UI stops working. Please follow the steps to upgrade lightwave container.
+* It is known in the latest lightwave 1.0.2 release, after lightwave container is upgraded, for instance, from 1.0.1 to 1.0.2, lightwave UI stops working. Please follow the steps to upgrade lightwave container.
 
     1. Backup "/opt/vmware/share/config/lightwave-ui-oidc.xml" and "/opt/vmware/vmware-sts/webapps/ROOT/index.jsp" before upgrade. _**i.e.**_ "Docker cp \<container-name\>: /opt/vmware/vmware-sts/webapps/ROOT/index.jsp"
 
