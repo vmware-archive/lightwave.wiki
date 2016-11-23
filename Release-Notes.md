@@ -25,7 +25,7 @@
 
     2. Perform the upgrade on all the containers.
 
-    3. Place "lightwave-ui-oidc.xml" (from step 1) into "/opt/vmware/share/config/lightwave-ui-oidc.xml” and "/opt/vmware/vmware-sts/webapps/ROOT/index.jsp". _**i.e.**_ "Docker cp index.jsp <container-name>:/opt/vmware/vmware-sts/webapps/ROOT/index.jsp"
+    3. Place "lightwave-ui-oidc.xml" (from step 1) into "/opt/vmware/share/config/lightwave-ui-oidc.xml” and "/opt/vmware/vmware-sts/webapps/ROOT/index.jsp". _**i.e.**_ "Docker cp index.jsp \<container-name\>:/opt/vmware/vmware-sts/webapps/ROOT/index.jsp"
 
     4. Check for UI functionality.
  
