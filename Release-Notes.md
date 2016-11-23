@@ -7,7 +7,7 @@
 
 ### Lightwave 1.0.1 Patch
 
-* This release allows three replicated Lightwave containers working behind load-balancer for high availability. The Lightwave UI is only accessible via LB. The Lightwave containers are deployed with host networking. 
+* This release allows three replicated Lightwave containers working behind load-balancer (LB) for high availability. The Lightwave UI is only accessible via LB. The Lightwave containers are deployed with host networking. 
 
 ### Lightwave 1.0.2 Patch
 
