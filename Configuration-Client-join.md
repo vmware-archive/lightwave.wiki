@@ -5,4 +5,5 @@ Verify your networking configuration! The client MUST have a valid hostname set 
 * Can you ping the server machine you are trying to join using its hostname? 
 
 If so you are ready to join. See "Configure networking" below on how to set up the client's DNS.
-* /opt/vmware/bin/domainjoin join yourdomain.com --password <password>  [--username Administrator@yourdomain.com]
+
+    /opt/vmware/bin/domainjoin join yourdomain.com --password <password>  [--username Administrator@yourdomain.com]
