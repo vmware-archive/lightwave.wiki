@@ -15,9 +15,14 @@
 * Enhancement in domain leave to allow force leave even when domain controller is offline.
 * Service dependency fix to allow lightwave container be more resilient against abrupt host shutdown/reboot etc.
 
+### Lightwave 1.0.3 Patch
+
+* Integrated windows authentication support: join lightwave to Active Directory (AD) allows one to register active directory as type of "native AD" to do kerberos authentication, i.e. lightwave computes user group membership same time as it authenticates the user to AD. It also allows one to use one's current logged in session to a windows box to authenticate with lightwave. 
+* Lightwave UI fixes issue in native AD provider registration/
+
 ## Known Issues
 
-* It is known in the latest lightwave 1.0.2 release, after lightwave container is upgraded, for instance, from 1.0.1 to 1.0.2, lightwave UI stops working. Please follow the steps to upgrade lightwave container.
+* It is known in the latest lightwave 1.0.2, 1.0.3 releases, after lightwave container is upgraded, for instance, from 1.0.1 to 1.0.2, lightwave UI stops working. Please follow the steps to upgrade lightwave container.
 
     1. Backup "/opt/vmware/share/config/lightwave-ui-oidc.xml" and "/opt/vmware/vmware-sts/webapps/ROOT/index.jsp" before upgrade. _**i.e.**_ "Docker cp \<container-name\>: /opt/vmware/vmware-sts/webapps/ROOT/index.jsp"
 
@@ -27,5 +32,5 @@
 
     4. Check for UI functionality.
 
-* Lightwave UI is only tested with local users/groups (which live in lightwave directory), integration with Active Directory is coming up shortly.
+* When upgrading lightwave from 1.0GA to 1.0.3 release, lightwave UI no longer comes up.  It is because tomcat 8.0.37 installs and sets JAVA_HOME to the latest version of java .i.e. OpenJDK-1.8.0.112. However, lightwave requires OpenJDK-1.8.0.102. Work-around is to simply repoint JAVA_HOME to OpenJDK-1.8.0.102, and restart 'vmware-stsd' service to resume lightwave UI.
  
