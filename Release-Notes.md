@@ -18,7 +18,7 @@
 ### Lightwave 1.0.3 Patch
 
 * Integrated windows authentication support: join lightwave to Active Directory (AD) allows one to register active directory as type of "native AD" to do kerberos authentication, i.e. lightwave computes user group membership same time as it authenticates the user to AD. It also allows one to use one's current logged in session to a windows box to authenticate with lightwave. 
-* Lightwave UI fixes issue in native AD provider registration/
+* Lightwave UI fixes issue in native AD provider registration.
 
 ## Known Issues
 
