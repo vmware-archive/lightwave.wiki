@@ -6,15 +6,15 @@
 
 	  Command:
 
-        /opt/vmware/bin/certool --genkey  
-								--privkey=<path to private key>  
-								--pubkey=<path to public key>
+        /opt/vmware/bin/certool --genkey
+                                --privkey=<path to private key>  
+                                --pubkey=<path to public key>
 
     Example:
 
-		/opt/vmware/bin/certool --genkey  
-								--privkey=/home/joe/rui.key  
-								--pubkey=/home/joe/rui.pub
+        /opt/vmware/bin/certool --genkey
+                                --privkey=/home/joe/rui.key  
+                                --pubkey=/home/joe/rui.pub
 
 2. Create a config file for the Certificate Signing Request (CSR)
 
@@ -39,24 +39,24 @@
 
     Command:
 
-		/opt/vmware/bin/certool --gencert  
-								--config=<path to CSR config file>  
-								--privkey=<path to private key>  
-								--cert=<path to generated cert file>  
-								--server=<IP Address/FQDN of Lightwave CA>  
-								--srp-upn=<User Principal Name in Lightwave Directory>
-								--srp-pwd=<password>
+        /opt/vmware/bin/certool --gencert  
+                                --config=<path to CSR config file>  
+                                --privkey=<path to private key>  
+                                --cert=<path to generated cert file>  
+                                --server=<IP Address/FQDN of Lightwave CA>  
+                                --srp-upn=<User Principal Name in Lightwave Directory>
+                                --srp-pwd=<password>
 
 		Note: The Lightwave User must be part of the "CAAdmins" Lightwave group.
 
     Example:
 
-			/opt/vmware/bin/certool --gencert  
-									--config=/home/joe/rui.csr  
-									--privkey=/home/joe/rui.key  
-									--cert=/home/joe/rui.crt  
-									--server=dc-1.photon.local  
-									--srp-upn=administrator@photon.local  
-									--srp-pwd='Secret1!'
+        /opt/vmware/bin/certool --gencert  
+                                --config=/home/joe/rui.csr  
+                                --privkey=/home/joe/rui.key  
+                                --cert=/home/joe/rui.crt  
+                                --server=dc-1.photon.local  
+                                --srp-upn=administrator@photon.local  
+                                --srp-pwd='Secret1!'
 
-			Note: Password will be prompted for if not provided on command line
+    Note: Password will be prompted for if not provided on command line
