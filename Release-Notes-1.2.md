@@ -13,10 +13,11 @@
 
 ### Lightwave Domain Name Server
 * Support for secure dynamic update using GSS-TSIG
+* Code refactoring for the DNS cache layer and better layering
 * Scalability improvements 
-** LRU Cache
-** Replication using change notification 
-** Better concurrency by fine grained locking model
+* LRU Cache
+* Replication using change notification 
+* Better concurrency by fine grained locking model
 * Performance improvements 
 * Reliability improvenents and fixes
 * Forwarder timeout
