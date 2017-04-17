@@ -18,10 +18,9 @@
 ** Replication using change notification 
 ** Better concurrency by fine grained locking model
 * Performance improvements 
-* Reliability improvenents 
-* Forwarded timeout
- 
-
+* Reliability improvenents and fixes
+* Forwarder timeout
+* Better error messages to vmdns-cli
 
 ### Lightwave token service
 
