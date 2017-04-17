@@ -23,6 +23,7 @@
 * Reliability improvenents and fixes
 * Forwarder timeout
 * Better error messages to vmdns-cli
+* Build improvements
 
 ### Lightwave token service
 
