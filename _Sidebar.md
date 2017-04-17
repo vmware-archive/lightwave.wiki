@@ -1,6 +1,6 @@
 - [Home](Home)
   - [Release Notes](https://github.com/vmware/lightwave/wiki/Release-Notes)
-    - [Lightwave 1.2](https://github.com/vmware/lightwave/wiki/Release-Notes-1_2)
+    - [Lightwave 1.2](https://github.com/vmware/lightwave/wiki/Release-Notes-1.2)
   - [FAQ](https://github.com/vmware/lightwave/wiki/Frequently-Asked-Questions)
   - [Build Lightwave](https://github.com/vmware/lightwave/blob/dev/BUILD.MD)
   - [Components](https://github.com/vmware/lightwave/wiki/Components.md)
