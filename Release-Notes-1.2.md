@@ -12,6 +12,15 @@
 * Build cleanup
 
 ### Lightwave Domain Name Server
+* Support for secure dynamic update using GSS-TSIG
+* Scalability improvements 
+** LRU Cache
+** Replication using change notification 
+** Better concurrency by fine grained locking model
+* Performance improvements 
+* Reliability improvenents 
+* Forwarded timeout
+ 
 
 
 ### Lightwave token service
