@@ -13,6 +13,7 @@
 
 ### Lightwave Domain Name Server
 * Support for secure dynamic update using GSS-TSIG
+* Conform to standard for how DNS names are handled
 * Code refactoring for the DNS cache layer and better layering
 * Scalability improvements 
 * LRU Cache
