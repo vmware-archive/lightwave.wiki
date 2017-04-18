@@ -5,7 +5,7 @@
 ### Lightwave Certificate Authority
 
 * AIA extension added to the issued certificates and CRLs, This improves the root certificate discovery
-* CSR client side validation for hostname, CSR can be validated by trusted services act as RA in PKIX framework.
+* client side CSR validation for hostname and ip address for SSL certificates. 
 * New option to allow multiple SAN in SSL certificate, This allows certificate generation for servers behind LB and certificates for K8S masters. 
 * Logging improvements when the service runs in a container.
 * [Preview, not enabled by default] REST endpoints for certificate authority.
@@ -21,7 +21,7 @@
 * Better concurrency by fine grained locking model
 * Performance improvements 
 * Reliability improvenents and fixes
-* Forwarder timeout
+* Forwarder timeout, so the DNS service does not if the external DNS server does not respond in time.
 * Better error messages to vmdns-cli
 * Build improvements
 
