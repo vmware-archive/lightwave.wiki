@@ -27,4 +27,7 @@
 
 ### Lightwave token service
 
-* Support K8S
+* Integrated OIDC Support for K8S cluster
+* Merge lightwave identity service into token service as a library
+* Merge various protocol heads as one single war for better runtime footprint and performance
+* Consolidate 3rd party dependencies to the necessities
