@@ -1,6 +1,10 @@
 ### Lightwave Directory
 
-* ACL support
+* SD based entry level ACL support - fresh new deployment only.
+* Automatic tombstone entries aging.
+* Allow concurrent group membership addition/deletion from different domain controllers.
+* Domain functional level management support.
+* Addressed various out of order replication race condition bugs.
 
 ### Lightwave Certificate Authority
 
