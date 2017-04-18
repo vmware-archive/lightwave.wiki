@@ -25,7 +25,7 @@
 * Better error messages to vmdns-cli
 * Build improvements
 
-### Lightwave token service
+### Lightwave Token Service
 
 * Integrated OIDC Support for K8S cluster
 * Merge lightwave identity service into token service as a library
