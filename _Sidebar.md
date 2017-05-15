@@ -12,7 +12,7 @@
     - [UI](https://github.com/vmware/lightwave/wiki/Components-UI)
   - Configuration
     - [Install](https://github.com/vmware/lightwave/wiki/Install)
-    - [Deploy on public cloud](https://github.com/vmware/lightwave/wiki/Deploy)
+    - [Deploy on cloud](https://github.com/vmware/lightwave/wiki/Deploy)
     - [Server](https://github.com/vmware/lightwave/wiki/Configuration-Server.md)
       - [Promote](https://github.com/vmware/lightwave/wiki/Configuration-Server-Promote)
       - [Demote](https://github.com/vmware/lightwave/wiki/Configuration-Server-Demote.md)
