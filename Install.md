@@ -66,5 +66,3 @@ Download the Lightwave RPMs to current directory.
 * rpm -i vmware-sts-client-*.rpm
 * rpm -i vmware-ic-config-*.rpm
 
-
-## Deploy lightwave on Google cloud (GCE)
