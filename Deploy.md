@@ -6,15 +6,7 @@ Please follow GCE's gcloud SDK install guide @ https://cloud.google.com/sdk/down
 
 ### With Photon OS
 
-1. Uploade PhotonOS base image built for GCE 
-
-Log in to your GCE account and create a project, i.e. named 'lightwave domain'. Go to https://vmware.github.io/photon/ to download PhotonOS image built for GCE and upload to your GCE project.
-
-2. Launch a PhotonOS instance
-
-Browse to 'Compute Engine' -> 'VM instances' -> 'CREATE INSTANCE', from where we will set up lightwave domain with first domain controller, i.e. 'lightwave-dc01'. You should be able to choose '1G' memory, and make sure you choose 'customer image' and browse to your project and choose the PhotonOS image you uploaded in step 1. Click to enable 'http/https'.
-
-3. Set up firewall rules
+1. Set up firewall rules
 
  * For lightwave DNS we need open protocols and port: udp:53 tcp:53
 
@@ -23,6 +15,14 @@ Browse to 'Compute Engine' -> 'VM instances' -> 'CREATE INSTANCE', from where we
  * For lightwave sts we need open protocols and port: tcp:443
 
  * For lightwave rpc and others we need open protocols and port: tcp:88 tcp:88 tcp:2012 tcp:2014 tcp:2020
+
+2. Uploade PhotonOS base image built for GCE 
+
+Log in to your GCE account and create a project, i.e. named 'lightwave domain'. Go to https://vmware.github.io/photon/ to download PhotonOS image built for GCE and upload to your GCE project.
+
+3. Launch a PhotonOS instance
+
+Browse to 'Compute Engine' -> 'VM instances' -> 'CREATE INSTANCE', from where we will set up lightwave domain with first domain controller, i.e. 'lightwave-dc01'. You should be able to choose '1G' memory, and make sure you choose 'customer image' and browse to your project and choose the PhotonOS image you uploaded in step 1. Click to enable 'http/https'.
 
 4. Set hostname for your lightwave instance
 
@@ -36,9 +36,16 @@ Click on the VM instance launched in step 2 and click 'edit' and browse to "Cust
 $(curl --silent "http://metadata.google.internal/computeMetadata/v1/instance/attributes/hostname" -H "Metadata-Flavor: Google")
 Note: "startup-script" allows you to preserve your host name during instance reboot.
 
-Make sure you run 'systemctl restart systemd-networkd; systemctl restart systems-resolved'.
 
-5. Install lightwave
+5. Configure the host to point to 1st lightwave as its DNS
+
+Open '/etc/resolve.conf' and add "nameserver 1st_lightwave_instance_ip" for instance "nameserver 10.138.0.6" at the top line.
+
+**Make sure you run 'systemctl restart systemd-networkd; systemctl restart systems-resolved'.**
+
+6. Install lightwave
+
+Connect to your VM instance, and run 'sudo su' to be root. 
 
 * tdnf makecache
 
@@ -46,11 +53,17 @@ Make sure you run 'systemctl restart systemd-networkd; systemctl restart systems
 
 * tdnf install -y vmware-lightwave-server-1.2.0
 
-6. Promote your first lightwave domain controller
+7. Promote your first lightwave domain controller
 
 * /opt/vmware/bin/configure-lightwave-server --domain <domain name> --password <password>
 
+8. Deploy 2nd lightwave instance joining to lightwave domain
 
+Repeat Step 2, 3, 4, 5 and 6 where we install and configure another instance. 
+
+9. Promote your second lightwave domain controller
+
+* /opt/vmware/bin/configure-lightwave-server --domain <domain name>  --password <password> --server <1st_lightwave_server_fqdn>
 
 
 
