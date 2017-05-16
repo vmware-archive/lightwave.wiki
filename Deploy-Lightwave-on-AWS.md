@@ -30,8 +30,8 @@ This can also be done through AWS web console by configuring 'security groups' s
 
     Security Groups associated with i-04a9fe9b2b97c5173
     Ports	Protocol	Source	launch-wizard-69
-    80	        tcp	0.0.0.0/0	✔
-    2012	tcp	0.0.0.0/0	✔
+    80	        tcp	        0.0.0.0/0	✔
+    2012	tcp	        0.0.0.0/0	✔
     2015	tcp	0.0.0.0/0	✔
     2020	tcp	0.0.0.0/0	✔
     2014	tcp	0.0.0.0/0	✔
