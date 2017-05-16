@@ -36,7 +36,7 @@ This can also be done through AWS web console by configuring 'security groups' s
     2020	tcp	0.0.0.0/0	✔
     2014	tcp	0.0.0.0/0	✔
     53	        udp	0.0.0.0/0	✔
-    389	        tcp	0.0.0.0/0	✔
+    389	    tcp	0.0.0.0/0	✔
     443	        tcp	0.0.0.0/0	✔
     88	        tcp	0.0.0.0/0	✔
     22	        tcp	0.0.0.0/0	✔
