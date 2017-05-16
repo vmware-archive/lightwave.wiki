@@ -2,9 +2,9 @@ Pre-requisites
 
 * Please follow GCE's gcloud SDK install guide @ https://cloud.google.com/sdk/downloads so that you can manipulate your GCE VM instances with gcloud CLIs including establishing SSH connections to your GCE VM instances.
 
-## With Photon OS
+# With Photon OS
 
-###1. Set up firewall rules
+##1. Set up firewall rules
 
  * For lightwave DNS we need open protocols and port: **udp:53, tcp:53**
 
