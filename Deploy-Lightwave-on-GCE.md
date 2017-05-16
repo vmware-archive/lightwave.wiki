@@ -48,10 +48,10 @@ Next, click on the VM instance launched in step 3 and click 'edit' and browse to
 
 Make sure hostname set correctly, hostname and hostname -f should return short name and fqdn
 
-* $hostname 
-* lw-dc01
-* $hostname -f
-* lw-dc01.photon.local
+    $hostname 
+     lw-dc01
+    $hostname -f
+     lw-dc01.photon.local
 
 Note: "startup-script" allows you to preserve your host name during instance reboot.
 
