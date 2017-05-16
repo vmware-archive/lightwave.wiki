@@ -8,13 +8,13 @@ Please follow GCE's gcloud SDK install guide @ https://cloud.google.com/sdk/down
 
 1. Set up firewall rules
 
- * For lightwave DNS we need open protocols and port: udp:53 tcp:53
+ * For lightwave DNS we need open protocols and port: **udp:53, tcp:53**
 
- * For lightwave ldap we need open protocols and port: ump:389 tcp:389 ump:636 tcp:636
+ * For lightwave ldap we need open protocols and port: **udp:389 tcp:389 udp:636 tcp:636**
 
- * For lightwave sts we need open protocols and port: tcp:443
+ * For lightwave sts we need open protocols and port: **tcp:443**
 
- * For lightwave rpc and others we need open protocols and port: tcp:88 tcp:88 tcp:2012 tcp:2014 tcp:2020
+ * For lightwave rpc and others we need open protocols and port: **tcp:88 tcp:88 tcp:2012 tcp:2014 tcp:2020**
 
 2. Uploade PhotonOS base image built for GCE 
 
