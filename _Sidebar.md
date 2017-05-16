@@ -13,7 +13,7 @@
   - Configuration
     - [Install](https://github.com/vmware/lightwave/wiki/Install)
     - [Deploy on cloud](https://github.com/vmware/lightwave/wiki/Deploy)
-      - [AWS](https://github.com/vmware/lightwave/wiki/Deploy-AWS)
+      - [AWS](https://github.com/vmware/lightwave/wiki/Deploy-Lightwave-on-AWS)
       - [GCE](https://github.com/vmware/lightwave/wiki/Deploy-Lightwave-on-GCE)
     - [Server](https://github.com/vmware/lightwave/wiki/Configuration-Server.md)
       - [Promote](https://github.com/vmware/lightwave/wiki/Configuration-Server-Promote)
