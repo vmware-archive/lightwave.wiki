@@ -54,7 +54,11 @@ Note: "startup-script" allows you to preserve your host name during instance reb
 
 Open '/etc/resolve.conf' and add "nameserver 1st_lightwave_instance_ip" for instance "nameserver 10.138.0.6" at the top line. Note: the first lightwave instance will also need this entry to point to itself in order for lightwave DNS work correctly.
 
-**Make sure you run 'systemctl restart systemd-networkd; systemctl restart systems-resolved'.**
+**Make sure you run 
+
+    systemctl restart systemd-networkd; systemctl restart systems-resolved'
+
+**
 
 6. Install lightwave
 
@@ -67,7 +71,7 @@ Connect to your VM instance, and run 'sudo su' to be root.
 
 7. Promote your first lightwave domain controller
 
-    /opt/vmware/bin/configure-lightwave-server --domain domain name --password password
+    * /opt/vmware/bin/configure-lightwave-server --domain <domain name> --password <password>
 
 8. Deploy 2nd lightwave instance joining to lightwave domain
 
@@ -75,7 +79,7 @@ Repeat Step 3, 4, 5 and 6 where we install and configure another instance.
 
 9. Promote your second lightwave domain controller
     
-    /opt/vmware/bin/configure-lightwave-server --domain <domain name>  --password <password> --server <1st_lightwave_server_fqdn>
+    * /opt/vmware/bin/configure-lightwave-server --domain <domain name>  --password <password> --server <1st_lightwave_server_fqdn>
 
 You can choose to bring up more lightwave domain controllers in the same lightwave domain by repeating step 8 and 9 above. 
  
