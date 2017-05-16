@@ -1,10 +1,8 @@
-## Deploy lightwave on Google cloud (GCE)
-
 Pre-requisites
 
 * Please follow GCE's gcloud SDK install guide @ https://cloud.google.com/sdk/downloads so that you can establish ssh connections to your GCE VM instances. 
 
-### With Photon OS
+## With Photon OS
 
 1. Set up firewall rules
 
@@ -84,4 +82,4 @@ Repeat Step 3, 4, 5 and 6 where we install and configure another instance.
 You can choose to bring up more lightwave domain controllers in the same lightwave domain by repeating step 8 and 9 above. 
  
 
-### With Ubuntu
+## With Ubuntu
