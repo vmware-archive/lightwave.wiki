@@ -2,7 +2,7 @@
 
 Pre-requisites
 
-* Please follow GCE's gcloud SDK install guide @ https://cloud.google.com/sdk/downloads so that you can establish ssh session to your GCE VM instances. 
+* Please follow GCE's gcloud SDK install guide @ https://cloud.google.com/sdk/downloads so that you can establish ssh connections to your GCE VM instances. 
 
 
 ### With Photon OS
