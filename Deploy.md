@@ -33,6 +33,7 @@ Click on the VM instance launched in step 2 and click 'edit' and browse to "Cust
 
 * "hostname" = FQDN of your host, for instance, "lw-dc01.photon.local' 
 * "startup-script" = 
+
 "#!/bin/bashhostname
 $(curl --silent "http://metadata.google.internal/computeMetadata/v1/instance/attributes/hostname" -H "Metadata-Flavor: Google")
 Note: "startup-script" allows you to preserve your host name during instance reboot.
