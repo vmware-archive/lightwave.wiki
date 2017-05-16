@@ -75,6 +75,8 @@ Repeat Step 3, 4, 5 and 6 where we install and configure another instance.
 
 9. Promote your second lightwave domain controller
 
+    'gcloud compute --project "lightwave-fu" ssh --zone "us-west1-a" "lightwave-dc01"'
+    
     /opt/vmware/bin/configure-lightwave-server --domain <domain name>  --password <password> --server <1st_lightwave_server_fqdn>
 
 You can choose to bring up more lightwave domain controllers in the same lightwave domain by repeating step 8 and 9 above. 
