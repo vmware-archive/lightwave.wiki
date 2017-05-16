@@ -4,7 +4,6 @@ Pre-requisites
 
 * Please follow GCE's gcloud SDK install guide @ https://cloud.google.com/sdk/downloads so that you can establish ssh connections to your GCE VM instances. 
 
-
 ### With Photon OS
 
 1. Set up firewall rules
@@ -33,9 +32,9 @@ Click on the VM instance launched in step 2 and click 'edit' and browse to "Cust
 
 * "hostname" = FQDN of your host, for instance, "lw-dc01.photon.local' 
 * "startup-script" = 
+    "#!/bin/bashhostname
+    $(curl --silent "http://metadata.google.internal/computeMetadata/v1/instance/attributes/hostname" -H     "Metadata-Flavor: Google")
 
-"#!/bin/bashhostname
-$(curl --silent "http://metadata.google.internal/computeMetadata/v1/instance/attributes/hostname" -H "Metadata-Flavor: Google")
 Note: "startup-script" allows you to preserve your host name during instance reboot.
 
 
@@ -49,17 +48,14 @@ Open '/etc/resolve.conf' and add "nameserver 1st_lightwave_instance_ip" for inst
 
 Connect to your VM instance, and run 'sudo su' to be root. 
 
-* sudo su 
-
-* tdnf makecache
-
-* tdnf install -y commons-daemon-1.0.15-8.ph1 openjre-1.8.0.112 apache-tomcat-8.5.8 (Require a specific version of 3rd dependency will be fixed in future lightwave server release).
-
-* tdnf install -y vmware-lightwave-server-1.2.0
+    sudo su 
+    tdnf makecache
+    tdnf install -y commons-daemon-1.0.15-8.ph1 openjre-1.8.0.112 apache-tomcat-8.5.8 (Require a specific version of 3rd dependency will be fixed in future lightwave server release).
+    tdnf install -y vmware-lightwave-server-1.2.0
 
 7. Promote your first lightwave domain controller
 
-* /opt/vmware/bin/configure-lightwave-server --domain <domain name> --password <password>
+    /opt/vmware/bin/configure-lightwave-server --domain <domain name> --password <password>
 
 8. Deploy 2nd lightwave instance joining to lightwave domain
 
@@ -67,7 +63,7 @@ Repeat Step 3, 4, 5 and 6 where we install and configure another instance.
 
 9. Promote your second lightwave domain controller
 
-* /opt/vmware/bin/configure-lightwave-server --domain <domain name>  --password <password> --server <1st_lightwave_server_fqdn>
+    /opt/vmware/bin/configure-lightwave-server --domain <domain name>  --password <password> --server <1st_lightwave_server_fqdn>
 
 
 
