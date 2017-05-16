@@ -18,17 +18,28 @@ Pre-requisites
 
 2. Upload PhotonOS base image built for GCE 
 
-Log in to your GCE account and create a project, i.e. named 'lightwave domain'. Go to https://vmware.github.io/photon/ to download PhotonOS image built for GCE and upload it your GCE project. You need go to Google storage to create a bucket and upload your image there. Then you go to images and select 'create an image', where you click 'cloud storage file' and choose the PhotonOs image you upload previously. 
+Log in to your GCE account and create a project, i.e. named 'lightwave domain'. Go to https://vmware.github.io/photon/ to download PhotonOS image built for GCE and upload it your GCE project. This includes two steps:
+
+ * Upload image to Google Storage: go to 'Storage' to create a bucket under your project and upload your image there. 
+ * Create customer image: go to 'images' and select 'create an image', where you choose 'cloud storage file' and pick the PhotonOs image you upload previously. 
 
 3. Launch a PhotonOS instance
 
-Browse to 'Compute Engine' -> 'VM instances' -> 'CREATE INSTANCE', from where we will set up lightwave domain with first domain controller, i.e. 'lightwave-dc01'. You should be able to choose '1G' memory, and make sure you choose 'customer image' and browse to your project and choose the PhotonOS image you uploaded in step 1. Click to enable 'http/https'.
+Browse to 'Compute Engine' -> 'VM instances' -> 'CREATE INSTANCE', from where we will set up lightwave domain with first domain controller, i.e. 'lightwave-dc01' and subsequent domain replica, i.e. 'lightwave-dc02' etc. 
+
+You should be able to choose '1G' memory, and make sure you choose 'customer image' and browse to your project and choose the PhotonOS image you uploaded in step 2. Click to enable 'http/https'.
 
 4. Set hostname for your lightwave instance
 
-Find out the 'gcloud' command, for instance 'gcloud compute --project "lightwave-fu" ssh --zone "us-west1-a" "lightwave-dc01"'. From your client machine, connect to your VM instance - 'lightwavev-dc01', update your hosts file to append "10.138.0.6 lw-dc01.lightwave.local lw-dc01". You should be able to retrieve your host IpAddr with 'ifconfig'.
+Find out the 'gcloud' command, for instance 
+    'gcloud compute --project "lightwave-fu" ssh --zone "us-west1-a" "lightwave-dc01"'. 
 
-Click on the VM instance launched in step 2 and click 'edit' and browse to "Custom metadata" and add two properties:
+From your client machine, connect to your VM instance - 'lightwavev-dc01', update your hosts file to append
+    "10.138.0.6 lw-dc01.lightwave.local lw-dc01". 
+
+You should be able to retrieve your host IpAddr with 'ifconfig' on eth0.
+
+Next, click on the VM instance launched in step 3 and click 'edit' and browse to "Custom metadata" and add two properties:
 
 * "hostname" = FQDN of your host, for instance, "lw-dc01.photon.local' 
 * "startup-script" = 
@@ -37,10 +48,9 @@ Click on the VM instance launched in step 2 and click 'edit' and browse to "Cust
 
 Note: "startup-script" allows you to preserve your host name during instance reboot.
 
+5. Configure the host to use the first lightwave as its DNS
 
-5. Configure the host to use 1st lightwave as its DNS
-
-Open '/etc/resolve.conf' and add "nameserver 1st_lightwave_instance_ip" for instance "nameserver 10.138.0.6" at the top line.
+Open '/etc/resolve.conf' and add "nameserver 1st_lightwave_instance_ip" for instance "nameserver 10.138.0.6" at the top line. Note: the first lightwave instance will also need this entry to point to itself in order for lightwave DNS work correctly.
 
 **Make sure you run 'systemctl restart systemd-networkd; systemctl restart systems-resolved'.**
 
@@ -65,8 +75,7 @@ Repeat Step 3, 4, 5 and 6 where we install and configure another instance.
 
     /opt/vmware/bin/configure-lightwave-server --domain <domain name>  --password <password> --server <1st_lightwave_server_fqdn>
 
-
-
+You can choose to bring up more lightwave domain controllers in the same lightwave domain by repeating step 8 and 9 above. 
  
 
 ### With Ubuntu
