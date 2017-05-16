@@ -28,8 +28,8 @@ Browse to 'Compute Engine' -> 'VM instances' -> 'CREATE INSTANCE', from where we
 
 This will be your first Lightwave Instance.  Click on the VM instance launched in step 2 and click 'edit' and browse to "Custom metadata" and add two properties:
 
-(1) "hostname" = FQDN of your host, for instance, "lw-dc01.photon.local' 
-(2) "startup-script" = 
+1. "hostname" = FQDN of your host, for instance, "lw-dc01.photon.local' 
+2. "startup-script" = 
 "#!/bin/bashhostname
 $(curl --silent "http://metadata.google.internal/computeMetadata/v1/instance/attributes/hostname" -H "Metadata-Flavor: Google")
 Note: Step (2) allows you to preserve your host name during instance reboot.
