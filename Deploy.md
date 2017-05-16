@@ -19,7 +19,7 @@ Pre-requisites
 
 2. Upload PhotonOS base image built for GCE 
 
-Log in to your GCE account and create a project, i.e. named 'lightwave domain'. Go to https://vmware.github.io/photon/ to download PhotonOS image built for GCE and upload it your GCE project. You need go to Google storage to create a bucket and upload your image there.  
+Log in to your GCE account and create a project, i.e. named 'lightwave domain'. Go to https://vmware.github.io/photon/ to download PhotonOS image built for GCE and upload it your GCE project. You need go to Google storage to create a bucket and upload your image there. Then you go to images and select 'create an image', where you click 'cloud storage file' and choose the PhotonOs image you upload previously. 
 
 3. Launch a PhotonOS instance
 
