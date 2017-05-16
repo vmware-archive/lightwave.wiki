@@ -67,7 +67,7 @@ Connect to your VM instance, and run 'sudo su' to be root.
 
 7. Promote your first lightwave domain controller
 
-    "/opt/vmware/bin/configure-lightwave-server --domain <domain name> --password <password>"
+    /opt/vmware/bin/configure-lightwave-server --domain domain name --password password
 
 8. Deploy 2nd lightwave instance joining to lightwave domain
 
