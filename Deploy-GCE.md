@@ -33,11 +33,11 @@ You should be able to choose '1G' memory, and make sure you choose 'customer ima
 
 Find out the 'gcloud' command, for instance 
     
-    'gcloud compute --project "lightwave-fu" ssh --zone "us-west1-a" "lightwave-dc01"'
+    gcloud compute --project "lightwave-fu" ssh --zone "us-west1-a" "lightwave-dc01"
     
 From your client machine, connect to your VM instance - 'lightwavev-dc01', update your hosts file to append
     
-     10.138.0.6 lw-dc01.lightwave.local lw-dc01
+    10.138.0.6 lw-dc01.lightwave.local lw-dc01
 
 You should be able to retrieve your host IpAddr with 'ifconfig' on eth0.
 
@@ -67,7 +67,7 @@ Connect to your VM instance, and run 'sudo su' to be root.
 
 7. Promote your first lightwave domain controller
 
-    /opt/vmware/bin/configure-lightwave-server --domain <domain name> --password <password>
+    "/opt/vmware/bin/configure-lightwave-server --domain <domain name> --password <password>"
 
 8. Deploy 2nd lightwave instance joining to lightwave domain
 
