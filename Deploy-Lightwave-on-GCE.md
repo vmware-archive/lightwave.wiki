@@ -90,3 +90,14 @@ You can choose to bring up more lightwave domain controllers in the same lightwa
  
 
 # With Ubuntu
+
+## Configure the firewall
+Follow the photon step 1 of Photon with photon to configure the firewall
+
+## Prepare the host image using Ubuntu 17.04 
+
+## Set the hostname using step 4 of Photon installation 
+
+## Download Ubuntu packages for lightwave and cyrus_sasl packages from vmware bintray
+
+## Promote the host instance as a domain controlle  
