@@ -56,7 +56,7 @@ You should be able to retrieve your host IpAddr with 'ifconfig' on eth0. Additio
 
 5. Configure the host to use the first lightwave as its DNS
 
-    vi /etc/systemd/network/10-dhcp-en.network
+    * vi /etc/systemd/network/10-dhcp-en.network
 
 In the section of [Network] append:
 
