@@ -16,29 +16,29 @@ Browse to 'Compute Engine' -> 'VM instances' -> 'CREATE INSTANCE', from where we
 
 3. Set up firewall rules
 
-3.1 For lightwave DNS we need open protocols and port: 
+ 3.1 For lightwave DNS we need open protocols and port: 
 
-udp:53
-tcp:53
+ udp:53
+ tcp:53
 
-3.2 For lightwave ldap we need open protocols and port: 
+ 3.2 For lightwave ldap we need open protocols and port: 
 
-udp:389
-tcp:389
-udp:636
-tcp:636
+ udp:389
+ tcp:389
+ udp:636
+ tcp:636
 
-3.3 For lightwave sts we need open protocols and port:
+ 3.3 For lightwave sts we need open protocols and port:
 
-tcp:443
+ tcp:443
 
-3.4 For lightwave rpc and others we need open protocols and port:
+ 3.4 For lightwave rpc and others we need open protocols and port:
 
-tcp:88
-udp:88
-tcp:2012
-tcp:2014
-tcp:2020
+ tcp:88
+ udp:88
+ tcp:2012
+ tcp:2014
+ tcp:2020
 
 4. Set hostname
 
