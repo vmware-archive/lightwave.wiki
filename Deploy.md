@@ -49,6 +49,8 @@ Open '/etc/resolve.conf' and add "nameserver 1st_lightwave_instance_ip" for inst
 
 Connect to your VM instance, and run 'sudo su' to be root. 
 
+* sudo su 
+
 * tdnf makecache
 
 * tdnf install -y commons-daemon-1.0.15 openjre-1.8.0.112 apache-tomcat-8.5.8 (Require a specific version of 3rd dependency will be fixed in future lightwave server release).
