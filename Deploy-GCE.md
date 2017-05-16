@@ -58,6 +58,8 @@ Open '/etc/resolve.conf' and add "nameserver 1st_lightwave_instance_ip" for inst
 
     systemctl restart systemd-networkd; systemctl restart systems-resolved
 
+to allow network/hostname configuration take effect on your VM instance.
+
 6. Install lightwave
 
 Connect to your VM instance, and run 'sudo su' to be root. 
