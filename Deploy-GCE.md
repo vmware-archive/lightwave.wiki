@@ -32,6 +32,7 @@ You should be able to choose '1G' memory, and make sure you choose 'customer ima
 4. Set hostname for your lightwave instance
 
 Find out the 'gcloud' command, for instance 
+    
     'gcloud compute --project "lightwave-fu" ssh --zone "us-west1-a" "lightwave-dc01"'
     
 
