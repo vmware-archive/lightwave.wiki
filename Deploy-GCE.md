@@ -54,11 +54,9 @@ Note: "startup-script" allows you to preserve your host name during instance reb
 
 Open '/etc/resolve.conf' and add "nameserver 1st_lightwave_instance_ip" for instance "nameserver 10.138.0.6" at the top line. Note: the first lightwave instance will also need this entry to point to itself in order for lightwave DNS work correctly.
 
-**Make sure you run 
+**Make sure you run**
 
-    systemctl restart systemd-networkd; systemctl restart systems-resolved'
-
-**
+    systemctl restart systemd-networkd; systemctl restart systems-resolved
 
 6. Install lightwave
 
