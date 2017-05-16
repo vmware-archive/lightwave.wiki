@@ -38,7 +38,7 @@ $(curl --silent "http://metadata.google.internal/computeMetadata/v1/instance/att
 Note: "startup-script" allows you to preserve your host name during instance reboot.
 
 
-5. Configure the host to point to 1st lightwave as its DNS
+5. Configure the host to use 1st lightwave as its DNS
 
 Open '/etc/resolve.conf' and add "nameserver 1st_lightwave_instance_ip" for instance "nameserver 10.138.0.6" at the top line.
 
