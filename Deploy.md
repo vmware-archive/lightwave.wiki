@@ -14,7 +14,33 @@ Log in to your GCE account and create a project, i.e. named 'lightwave domain'. 
 
 Browse to 'Compute Engine' -> 'VM instances' -> 'CREATE INSTANCE', from where we will set up lightwave domain with first domain controller, i.e. 'lightwave-dc01'. You should be able to choose '1G' memory, and make sure you choose 'customer image' and browse to your project and choose the PhotonOS image you uploaded in step 1. Click to enable 'http/https'.
 
-3. Set hostname
+3. Set up firewall rules
+
+3.1 For lightwave DNS we need open protocols and port: 
+
+udp:53
+tcp:53
+
+3.2 For lightwave ldap we need open protocols and port: 
+
+udp:389
+tcp:389
+udp:636
+tcp:636
+
+3.3 For lightwave sts we need open protocols and port:
+
+tcp:443
+
+3.4 For lightwave rpc and others we need open protocols and port:
+
+tcp:88
+udp:88
+tcp:2012
+tcp:2014
+tcp:2020
+
+4. Set hostname
 
 This will be your first Lightwave Instance.  Click on the VM instance launched in step 2 and click 'edit' and browse to "Custom metadata" and add two properties:
 
@@ -26,7 +52,7 @@ Note: Step (2) allows you to preserve your host name during instance reboot.
 
 Go to your VM instance, and find out the 'gcloud' command, for instance 'gcloud compute --project "lightwave-fu" ssh --zone "us-west1-a" "lightwave-dc01"'. From your client machine, open a terminal and connect to your VM instance - 'lightwavev-dc01', update your hosts file to append "10.138.0.6 lw-dc01.lightwave.local lw-dc01"
 
-4. Set up firewall rules
+
 
 
  
