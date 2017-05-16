@@ -44,30 +44,24 @@ This can also be done through AWS web console by configuring 'security groups' s
     53	tcp	0.0.0.0/0	✔
     88	udp	0.0.0.0/0	✔
 
-3. Set hostname for your lightwave instance
+4. Set hostname for your lightwave instance
 
-Find out the 'gcloud' command, for instance 
+Connect to your instance via ssh, update your hosts file '/etc/hosts/' to append
     
-    gcloud compute --project "lightwave-fu" ssh --zone "us-west1-a" "lightwave-dc01"
-    
-From your client machine, connect to your VM instance - 'lightwavev-dc01', update your hosts file to append
-    
-    10.138.0.6 lw-dc01.lightwave.local lw-dc01
+    172.31.1.242 lw-dc01.lightwave.local lw-dc01
 
-You should be able to retrieve your host IpAddr with 'ifconfig' on eth0.
+You should be able to retrieve your host IpAddr with 'ifconfig' on eth0. Additionally run:
 
-Next, click on the VM instance launched in step 3 and click 'edit' and browse to "Custom metadata" and add two properties:
-
-* "hostname" = FQDN of your host, for instance, "lw-dc01.photon.local' 
-* "startup-script" = 
-    "#!/bin/bashhostname
-    $(curl --silent "http://metadata.google.internal/computeMetadata/v1/instance/attributes/hostname" -H     "Metadata-Flavor: Google")"
-
-Note: "startup-script" allows you to preserve your host name during instance reboot.
+    hostnamectl set-hostname --static lw-dc01
 
 5. Configure the host to use the first lightwave as its DNS
 
-Open '/etc/resolve.conf' and add "nameserver 1st_lightwave_instance_ip" for instance "nameserver 10.138.0.6" at the top line. Note: the first lightwave instance will also need this entry to point to itself in order for lightwave DNS work correctly.
+    vi /etc/systemd/network/10-dhcp-en.network
+
+In the section of [Network] append:
+
+    DNS=172.31.5.222 //This is the IPAddr of first lightwave instance
+    Domains=photon.local //This is the lightwave domain name we intend to set up
 
 **Make sure you run**
 
@@ -77,9 +71,8 @@ to allow network/hostname configuration take effect on your VM instance.
 
 6. Install lightwave
 
-Connect to your VM instance, and run 'sudo su' to be root. 
+Connect to your VM instance via ssh
 
-    sudo su 
     tdnf makecache
     tdnf install -y commons-daemon-1.0.15-8.ph1 openjre-1.8.0.112 apache-tomcat-8.5.8 (Require a specific version of 3rd dependency will be fixed in future lightwave server release)
     tdnf install -y vmware-lightwave-server-1.2.0
@@ -90,7 +83,7 @@ Connect to your VM instance, and run 'sudo su' to be root.
 
 8. Deploy 2nd lightwave instance joining to lightwave domain
 
-Repeat Step 3, 4, 5 and 6 where we install and configure another instance. 
+Repeat Step 2, 3, 4, 5 and 6 where we install and configure another instance. 
 
 9. Promote your second lightwave domain controller
     
