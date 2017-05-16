@@ -35,9 +35,9 @@ Find out the 'gcloud' command, for instance
     
     'gcloud compute --project "lightwave-fu" ssh --zone "us-west1-a" "lightwave-dc01"'
     
-
 From your client machine, connect to your VM instance - 'lightwavev-dc01', update your hosts file to append
-    "10.138.0.6 lw-dc01.lightwave.local lw-dc01". 
+    
+     10.138.0.6 lw-dc01.lightwave.local lw-dc01
 
 You should be able to retrieve your host IpAddr with 'ifconfig' on eth0.
 
