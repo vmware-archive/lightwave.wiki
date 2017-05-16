@@ -4,7 +4,7 @@ Pre-requisites
 
 ## With Photon OS
 
-1. Set up firewall rules
+###1. Set up firewall rules
 
  * For lightwave DNS we need open protocols and port: **udp:53, tcp:53**
 
