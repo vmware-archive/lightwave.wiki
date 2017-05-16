@@ -12,9 +12,9 @@
     - [UI](https://github.com/vmware/lightwave/wiki/Components-UI)
   - Configuration
     - [Install](https://github.com/vmware/lightwave/wiki/Install)
-    - [Deploy on cloud](https://github.com/vmware/lightwave/wiki/Deploy)
-      - [AWS](https://github.com/vmware/lightwave/wiki/Deploy-Lightwave-on-AWS)
-      - [GCE](https://github.com/vmware/lightwave/wiki/Deploy-Lightwave-on-GCE)
+    - [Deploy on Public Clouds](https://github.com/vmware/lightwave/wiki/Deploy)
+      - [Lightwave on AWS](https://github.com/vmware/lightwave/wiki/Deploy-Lightwave-on-AWS)
+      - [Lightwave on GCE](https://github.com/vmware/lightwave/wiki/Deploy-Lightwave-on-GCE)
     - [Server](https://github.com/vmware/lightwave/wiki/Configuration-Server.md)
       - [Promote](https://github.com/vmware/lightwave/wiki/Configuration-Server-Promote)
       - [Demote](https://github.com/vmware/lightwave/wiki/Configuration-Server-Demote.md)
