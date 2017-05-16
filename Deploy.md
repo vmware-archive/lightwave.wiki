@@ -2,7 +2,8 @@
 
 Pre-requisites
 
-Please follow GCE's gcloud SDK install guide @ https://cloud.google.com/sdk/downloads so that you can establish ssh session to your GCE VM instances. 
+* Please follow GCE's gcloud SDK install guide @ https://cloud.google.com/sdk/downloads so that you can establish ssh session to your GCE VM instances. 
+
 
 ### With Photon OS
 
@@ -16,9 +17,9 @@ Please follow GCE's gcloud SDK install guide @ https://cloud.google.com/sdk/down
 
  * For lightwave rpc and others we need open protocols and port: **tcp:88 tcp:88 tcp:2012 tcp:2014 tcp:2020**
 
-2. Uploade PhotonOS base image built for GCE 
+2. Upload PhotonOS base image built for GCE 
 
-Log in to your GCE account and create a project, i.e. named 'lightwave domain'. Go to https://vmware.github.io/photon/ to download PhotonOS image built for GCE and upload to your GCE project.
+Log in to your GCE account and create a project, i.e. named 'lightwave domain'. Go to https://vmware.github.io/photon/ to download PhotonOS image built for GCE and upload it your GCE project. You need go to Google storage to create a bucket and upload your image there.  
 
 3. Launch a PhotonOS instance
 
@@ -59,7 +60,7 @@ Connect to your VM instance, and run 'sudo su' to be root.
 
 8. Deploy 2nd lightwave instance joining to lightwave domain
 
-Repeat Step 2, 3, 4, 5 and 6 where we install and configure another instance. 
+Repeat Step 3, 4, 5 and 6 where we install and configure another instance. 
 
 9. Promote your second lightwave domain controller
 
