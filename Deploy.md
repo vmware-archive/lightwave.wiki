@@ -24,17 +24,32 @@ Browse to 'Compute Engine' -> 'VM instances' -> 'CREATE INSTANCE', from where we
 
  * For lightwave rpc and others we need open protocols and port: tcp:88 tcp:88 tcp:2012 tcp:2014 tcp:2020
 
-4. Set hostname
+4. Set hostname for your lightwave instance
 
-This will be your first Lightwave Instance.  Click on the VM instance launched in step 2 and click 'edit' and browse to "Custom metadata" and add two properties:
+Find out the 'gcloud' command, for instance 'gcloud compute --project "lightwave-fu" ssh --zone "us-west1-a" "lightwave-dc01"'. From your client machine, connect to your VM instance - 'lightwavev-dc01', update your hosts file to append "10.138.0.6 lw-dc01.lightwave.local lw-dc01". You should be able to retrieve your host IpAddr with 'ifconfig'.
 
-1. "hostname" = FQDN of your host, for instance, "lw-dc01.photon.local' 
-2. "startup-script" = 
+Click on the VM instance launched in step 2 and click 'edit' and browse to "Custom metadata" and add two properties:
+
+* "hostname" = FQDN of your host, for instance, "lw-dc01.photon.local' 
+* "startup-script" = 
 "#!/bin/bashhostname
 $(curl --silent "http://metadata.google.internal/computeMetadata/v1/instance/attributes/hostname" -H "Metadata-Flavor: Google")
-Note: Step (2) allows you to preserve your host name during instance reboot.
+Note: "startup-script" allows you to preserve your host name during instance reboot.
 
-Go to your VM instance, and find out the 'gcloud' command, for instance 'gcloud compute --project "lightwave-fu" ssh --zone "us-west1-a" "lightwave-dc01"'. From your client machine, open a terminal and connect to your VM instance - 'lightwavev-dc01', update your hosts file to append "10.138.0.6 lw-dc01.lightwave.local lw-dc01"
+Make sure you run 'systemctl restart systemd-networkd; systemctl restart systems-resolved'.
+
+5. Install lightwave
+
+* tdnf makecache
+
+* tdnf install -y commons-daemon-1.0.15 openjre-1.8.0.112 apache-tomcat-8.5.8 (Require a specific version of 3rd dependency will be fixed in future lightwave server release).
+
+* tdnf install -y vmware-lightwave-server-1.2.0
+
+6. Promote your first lightwave domain controller
+
+* /opt/vmware/bin/configure-lightwave-server --domain <domain name> --password <password>
+
 
 
 
