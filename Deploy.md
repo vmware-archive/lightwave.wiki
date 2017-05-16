@@ -1,5 +1,9 @@
 ## Deploy lightwave on Google cloud (GCE)
 
+Pre-requisites
+
+Please follow GCE's gcloud SDK install guide @ https://cloud.google.com/sdk/downloads so that you can establish ssh session to your GCE VM instances. 
+
 ### With Photon OS
 
 1. Uploade PhotonOS base image built for GCE 
@@ -8,8 +12,7 @@ Log in to your GCE account and create a project, i.e. named 'lightwave domain'. 
 
 2. Launch a PhotonOS instance
 
-Browse to 'Compute Engine' -> 'VM instances' -> 'CREATE INSTANCE', from where we will set up lightwave domain with first domain controller. You should be able to choose '1G' memory, and make sure you choose 'customer image' and browse to your project and choose the PhotonOS image you uploaded in step 1. Click to enable 'http/https'.
-
+Browse to 'Compute Engine' -> 'VM instances' -> 'CREATE INSTANCE', from where we will set up lightwave domain with first domain controller, i.e. 'lightwave-dc01'. You should be able to choose '1G' memory, and make sure you choose 'customer image' and browse to your project and choose the PhotonOS image you uploaded in step 1. Click to enable 'http/https'.
 
 3. Set hostname
 
@@ -19,11 +22,13 @@ This will be your first Lightwave Instance.  Click on the VM instance launched i
 (2) "startup-script" = 
 "#!/bin/bashhostname
 $(curl --silent "http://metadata.google.internal/computeMetadata/v1/instance/attributes/hostname" -H "Metadata-Flavor: Google")
+Note: Step (2) allows you to preserve your host name during instance reboot.
 
-Step (2) allows you to preserve your host name during instance reboot.
+Go to your VM instance, and find out the 'gcloud' command, for instance 'gcloud compute --project "lightwave-fu" ssh --zone "us-west1-a" "lightwave-dc01"'. From your client machine, open a terminal and connect to your VM instance - 'lightwavev-dc01', update your hosts file to append "10.138.0.6 lw-dc01.lightwave.local lw-dc01"
+
+4. Set up firewall rules
 
 
-Additionally, please download gcloud 
-
+ 
 
 ### With Ubuntu
