@@ -43,16 +43,22 @@ From the gcloud shell, ssh into the newly formed instance
     
     gcloud compute --project "lightwave-fu" ssh --zone "us-west1-a" "lightwave-dc01"
     
- Update your hosts file to append
-    
+ Update the /etc/hosts file with the following entry
+
+<ip-addr> <fqdn> <short-name>  (use ifconfig to determine your instance's ip address)
+
+For example    
+
     10.138.0.6 lw-dc01.lightwave.local lw-dc01
 
-You should be able to retrieve your host IpAddr with 'ifconfig' on eth0.
 
-Make sure hostname set correctly, hostname and hostname -f should return short name and fqdn
+Verify that the instance records the short name and fqdn correctly
+
+Run the following commands
 
     $hostname 
      lw-dc01
+
     $hostname -f
      lw-dc01.photon.local
 
