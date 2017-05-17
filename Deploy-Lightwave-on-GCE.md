@@ -40,6 +40,13 @@ Next, click on the VM instance launched in step 3 and click 'edit' and browse to
 
     hostname = FQDN of your host, for instance, "lw-dc01.photon.local' 
 
+## 4. Remove docker packages from the photon os instance
+Run following commands to remove docker from the vm instance
+
+    systemctl stop docker 
+    systemctl disable docker
+    tdnf remove docker 
+
 ## 4. Configure your instance with the right hostname
 
 In this section, we will login to our newly formed instance and configure the hostname correctly
