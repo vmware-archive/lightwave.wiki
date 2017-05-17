@@ -40,6 +40,7 @@ Next, click on the VM instance launched in step 3 and click 'edit' and browse to
 In this section, we will login to our newly formed instance and configure the hostname correctly
 
 * ssh into the newly formed instance
+* sudo su
     
 * Update the /etc/hosts file with the following entry
 
@@ -55,17 +56,20 @@ In this section, we will login to our newly formed instance and configure the ho
     $hostname -f
      lw-dc01.photon.local
 
-## 5. Configure the host to use the first lightwave as its DNS
+* Set the hostname using the following command
 
-Open '/etc/resolve.conf' and add "nameserver 1st_lightwave_instance_ip" for instance "nameserver 10.138.0.6" at the top line. Note: the first lightwave instance will also need this entry to point to itself in order for lightwave DNS work correctly.
+    $hostnamectl set-hostname lw-dc01
 
-**Make sure you run**
 
-    systemctl restart systemd-networkd; systemctl restart systems-resolved
+* Set the nameserver to be yourself. Edit /etc/resolv.conf
 
-to allow network/hostname configuration take effect on your VM instance.
+    nameserver 10.138.0.6
 
-## 6. Install lightwave
+* Restart systemd-networkd and systemd-resolved
+    systemctl restart systemd-networkd; systemctl restart systemd-resolved
+
+
+## 5. Install lightwave
 
 Connect to your VM instance, and run 'sudo su' to be root. 
 
