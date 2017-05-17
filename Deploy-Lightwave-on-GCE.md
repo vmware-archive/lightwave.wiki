@@ -46,6 +46,7 @@ Run following commands to remove docker from the vm instance
     systemctl stop docker 
     systemctl disable docker
     tdnf remove docker 
+    ip link del docker0
 
 ## 5. Configure your instance with the right hostname
 
