@@ -16,6 +16,9 @@ Pre-requisites
 
  * For lightwave rpc and others we need open protocols and port: **tcp:88 tcp:88 tcp:2012 tcp:2014 tcp:2020**
 
+   On GCP
+   udp:53;tcp:53;udp:389; tcp:389; udp:636; tcp:636;tcp:443;tcp:88; tcp:88; tcp:2012; tcp:2014; tcp:2020
+
 ## 2. Upload PhotonOS base image built for GCE 
 
 Log in to your GCE account and create a project, i.e. named 'lightwave domain'. Go to https://vmware.github.io/photon/ to download PhotonOS image built for GCE and upload it your GCE project. This includes two steps:
