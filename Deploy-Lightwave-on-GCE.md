@@ -43,16 +43,11 @@ In this section, we will login to our newly formed instance and configure the ho
     
 * Update the /etc/hosts file with the following entry
 
-<ip-addr> <fqdn> <short-name>  (use ifconfig to determine your instance's ip address)
-
-For example    
+    <ip-addr> <fqdn> <short-name> (use ifconfig to determine your instance's ip address)
 
     10.138.0.6 lw-dc01.lightwave.local lw-dc01
 
-
 * Verify that the instance records the short name and fqdn correctly
-
-Run the following commands
 
     $hostname 
      lw-dc01
