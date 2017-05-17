@@ -41,11 +41,9 @@ You should be able to retrieve your host IpAddr with 'ifconfig' on eth0.
 
 Next, click on the VM instance launched in step 3 and click 'edit' and browse to "Custom metadata" and add two properties:
 
-* "hostname" = FQDN of your host, for instance, "lw-dc01.photon.local' 
+    hostname = FQDN of your host, for instance, "lw-dc01.photon.local' 
 
-    "startup-script" = 
-    hostname
-    $(curl --silent "http://metadata.google.internal/computeMetadata/v1/instance/attributes/hostname" -H     "Metadata-Flavor: Google")
+    "startup-script" = hostname $(curl --silent http://metadata.google.internal/computeMetadata/v1/instance/attributes/hostname" -H     "Metadata-Flavor: Google")
 
 Make sure hostname set correctly, hostname and hostname -f should return short name and fqdn
 
