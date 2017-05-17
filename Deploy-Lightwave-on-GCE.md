@@ -47,7 +47,7 @@ Run following commands to remove docker from the vm instance
     systemctl disable docker
     tdnf remove docker 
 
-## 4. Configure your instance with the right hostname
+## 5. Configure your instance with the right hostname
 
 In this section, we will login to our newly formed instance and configure the hostname correctly
 
@@ -81,7 +81,7 @@ In this section, we will login to our newly formed instance and configure the ho
     systemctl restart systemd-networkd; systemctl restart systemd-resolved
 
 
-## 5. Install lightwave
+## 6. Install lightwave
 
 Connect to your VM instance, and run 'sudo su' to be root. 
 
