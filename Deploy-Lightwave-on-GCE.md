@@ -50,7 +50,7 @@ For example
     10.138.0.6 lw-dc01.lightwave.local lw-dc01
 
 
-*Verify that the instance records the short name and fqdn correctly
+* Verify that the instance records the short name and fqdn correctly
 
 Run the following commands
 
