@@ -39,11 +39,9 @@ Next, click on the VM instance launched in step 3 and click 'edit' and browse to
 
 In this section, we will login to our newly formed instance and configure the hostname correctly
 
-From the gcloud shell, ssh into the newly formed instance
+* ssh into the newly formed instance
     
-    gcloud compute --project "lightwave-fu" ssh --zone "us-west1-a" "lightwave-dc01"
-    
- Update the /etc/hosts file with the following entry
+* Update the /etc/hosts file with the following entry
 
 <ip-addr> <fqdn> <short-name>  (use ifconfig to determine your instance's ip address)
 
@@ -52,7 +50,7 @@ For example
     10.138.0.6 lw-dc01.lightwave.local lw-dc01
 
 
-Verify that the instance records the short name and fqdn correctly
+*Verify that the instance records the short name and fqdn correctly
 
 Run the following commands
 
