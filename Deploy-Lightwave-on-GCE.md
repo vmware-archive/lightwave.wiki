@@ -27,9 +27,19 @@ Browse to 'Compute Engine' -> 'VM instances' -> 'CREATE INSTANCE', from where we
 
 You should be able to choose '1G' memory, and make sure you choose 'customer image' and browse to your project and choose the PhotonOS image you uploaded in step 2. Click to enable 'http/https'.
 
-## 4. Set hostname for your lightwave instance
+Set the following in the startup script section
 
-Find out the 'gcloud' command, for instance 
+    hostname $(curl --silent http://metadata.google.internal/computeMetadata/v1/instance/attributes/hostname" -H     "Metadata-Flavor: Google")
+
+Next, click on the VM instance launched in step 3 and click 'edit' and browse to "Custom metadata" and add two properties:
+
+    hostname = FQDN of your host, for instance, "lw-dc01.photon.local' 
+
+## 4. Configure your instance with the right hostname
+
+In this section, we will login to our newly formed instance and configure the hostname correctly
+
+From the gcloud shell, ssh into the newly formed instance
     
     gcloud compute --project "lightwave-fu" ssh --zone "us-west1-a" "lightwave-dc01"
     
@@ -47,16 +57,12 @@ Next, click on the VM instance launched in step 3 and click 'edit' and browse to
 
     hostname = FQDN of your host, for instance, "lw-dc01.photon.local' 
 
-
-
 Make sure hostname set correctly, hostname and hostname -f should return short name and fqdn
 
     $hostname 
      lw-dc01
     $hostname -f
      lw-dc01.photon.local
-
-Note: "startup-script" allows you to preserve your host name during instance reboot.
 
 ## 5. Configure the host to use the first lightwave as its DNS
 
