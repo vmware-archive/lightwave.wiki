@@ -1,6 +1,7 @@
 Pre-requisites
 
 * Please follow GCE's gcloud SDK install guide @ https://cloud.google.com/sdk/downloads so that you can manipulate your GCE VM instances with gcloud CLIs including establishing SSH connections to your GCE VM instances.
+* If you happen to forget your passphrase you set to access your SSH key for gcloud compute engine, you may go to $HOME/.ssh directory and remove the files named 'google_compute_engin' and 'google_compute_engine.pub', and issue your 'gcloud ssh' command, which will run through set up passphrase, upload your ssh pub to GCE etc. to update everything.
 
 # With Photon OS
 
