@@ -39,6 +39,7 @@ Next, click on the VM instance launched in step 3 and click 'edit' and browse to
 In this section, we will login to our newly formed instance and configure the hostname correctly
 
 * ssh into the newly formed instance
+
       $ sudo su
     
 * Remove docker packages from the photon os instance
