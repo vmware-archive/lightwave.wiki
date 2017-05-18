@@ -6,18 +6,10 @@ Pre-requisites
 
 # With Photon OS
 
-## 1. Set up firewall rules
+## 1. Set up firewall rules (if need to access the servers externallu, by default GCF allow all internal traffic within the VPC)
 
- * For lightwave DNS we need open protocols and port: **udp:53, tcp:53**
-
- * For lightwave ldap we need open protocols and port: **udp:389 tcp:389 udp:636 tcp:636**
-
- * For lightwave sts we need open protocols and port: **tcp:443**
-
- * For lightwave rpc and others we need open protocols and port: **tcp:88 tcp:88 tcp:2012 tcp:2014 tcp:2020**
-
-   On GCP
-   udp:53;tcp:53;udp:389; tcp:389; udp:636; tcp:636;tcp:443;tcp:88; tcp:88; tcp:2012; tcp:2014; tcp:2020
+ * Open lightwave ports - by allowing Ingress connections to following ports
+   udp:53;tcp:53;udp:389; tcp:389; udp:636; tcp:636;tcp:443;udp:88; tcp:88; tcp:2012; tcp:2014; tcp:2020
 
 ## 2. Upload PhotonOS base image built for GCE 
 
