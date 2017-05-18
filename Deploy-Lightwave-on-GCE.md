@@ -34,21 +34,25 @@ Next, click on the VM instance launched in step 3 and click 'edit' and browse to
 
     hostname = FQDN of your host, for instance, "lw-dc01.photon.local' 
 
-## 4. Remove docker packages from the photon os instance
-Run following commands to remove docker from the vm instance. 
-
-    systemctl stop docker 
-    systemctl disable docker
-    tdnf remove docker 
-    ip link del docker0
-
 ## 5. Configure your instance with the right hostname
 
 In this section, we will login to our newly formed instance and configure the hostname correctly
 
 * ssh into the newly formed instance
-* sudo su
+      $ sudo su
     
+* Remove docker packages from the photon os instance
+Run following commands to remove docker from the vm instance. 
+
+      # systemctl stop docker 
+      # systemctl disable docker
+      # tdnf remove docker 
+      # ip link del docker0
+
+* Set the hostname using the following command
+
+      # hostnamectl set-hostname lw-dc01
+
 * Update the /etc/hosts file with the following entry
 
     <ip-addr> <fqdn> <short-name> (use ifconfig to determine your instance's ip address)
@@ -57,24 +61,19 @@ In this section, we will login to our newly formed instance and configure the ho
 
 * Verify that the instance records the short name and fqdn correctly
 
-    $hostname 
-    lw-dc01
+        # hostname 
+          lw-dc01
 
-    $hostname -f
-    lw-dc01.photon.local
-
-* Set the hostname using the following command
-
-    $hostnamectl set-hostname lw-dc01
-
+        # hostname -f
+          lw-dc01.photon.local
 
 * Set the nameserver to be yourself. Edit /etc/resolv.conf
 
-    nameserver 10.138.0.6
+        nameserver 10.138.0.6
 
 * Restart systemd-networkd and systemd-resolved
-    systemctl restart systemd-networkd; systemctl restart systemd-resolved
-
+        
+        systemctl restart systemd-networkd; systemctl restart systemd-resolved
 
 ## 6. Install lightwave
 
