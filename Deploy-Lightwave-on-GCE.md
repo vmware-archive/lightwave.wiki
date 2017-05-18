@@ -53,15 +53,15 @@ In this section, we will login to our newly formed instance and configure the ho
 
     <ip-addr> <fqdn> <short-name> (use ifconfig to determine your instance's ip address)
 
-    10.138.0.6 lw-dc01.lightwave.local lw-dc01
+        10.138.0.6 lw-dc01.lightwave.local lw-dc01
 
 * Verify that the instance records the short name and fqdn correctly
 
     $hostname 
-     lw-dc01
+    lw-dc01
 
     $hostname -f
-     lw-dc01.photon.local
+    lw-dc01.photon.local
 
 * Set the hostname using the following command
 
