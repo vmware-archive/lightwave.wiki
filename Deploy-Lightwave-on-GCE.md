@@ -8,7 +8,7 @@ Pre-requisites
 
 ## 1. Set up firewall rules 
 
-Only needed if the servers needs to be accessed externally, by default GCF allow all internal traffic within the VPC)
+Only needed if the servers needs to be accessed externally, (by default GCF allow all internal traffic within the VPC)
 
  * Open lightwave ports - by allowing Ingress connections to following ports
    udp:53;tcp:53;udp:389; tcp:389; udp:636; tcp:636;tcp:443;udp:88; tcp:88; tcp:2012; tcp:2014; tcp:2020
