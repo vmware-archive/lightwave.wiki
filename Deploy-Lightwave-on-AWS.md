@@ -55,9 +55,17 @@ You should be able to retrieve your host IpAddr with 'ifconfig' on eth0. Additio
 
     hostnamectl set-hostname lw-dc01
 
+Remove docker packages from the photon os instance
+Run following commands to remove docker from the vm instance. 
+
+      # systemctl stop docker 
+      # systemctl disable docker
+      # tdnf remove docker 
+      # ip link del docker0
+
 ## 5. Configure the host to use the first lightwave as its DNS
 
-    * vi /etc/systemd/network/10-dhcp-en.network
+    vi /etc/systemd/network/10-dhcp-en.network
 
 In the section of [Network] append:
 
@@ -88,6 +96,6 @@ Repeat Step 2, 3, 4, 5 and 6 where we install and configure another instance.
 
 ## 9. Promote your second lightwave domain controller
     
-    * /opt/vmware/bin/configure-lightwave-server --domain <domain name>  --password <password> --server <1st_lightwave_server_fqdn>
+    /opt/vmware/bin/configure-lightwave-server --domain <domain name>  --password <password> --server <1st_lightwave_server_fqdn>
 
 You can choose to bring up more lightwave domain controllers in the same lightwave domain by repeating step 8 and 9 above. 
