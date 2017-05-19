@@ -4,6 +4,8 @@
   - [FAQ](https://github.com/vmware/lightwave/wiki/Frequently-Asked-Questions)
   - [Build Lightwave](https://github.com/vmware/lightwave/blob/dev/BUILD.MD)
   - [Lightwave on major Linux distros](https://github.com/vmware/lightwave/wiki/distro)
+    - [Lightwave on Ubuntu](https://github.com/vmware/lightwave/wiki/ubuntu)
+    - [Lightwave on Fedora](https://github.com/vmware/lightwave/wiki/fedora)
   - [Components](https://github.com/vmware/lightwave/wiki/Components.md)
     - [Directory](https://github.com/vmware/lightwave/wiki/Component-Directory)
     - [DNS](https://github.com/vmware/lightwave/wiki/Component-Dns)
