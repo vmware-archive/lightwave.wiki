@@ -1,0 +1,1 @@
+As a preview if you are on lightwave/dev, you should be able to build and install lightwave on major linux distros: Ubuntu, Fedora, Redhat in addition to PhotonOS by VMware.
