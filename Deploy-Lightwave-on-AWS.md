@@ -55,7 +55,7 @@ You should be able to retrieve your host IpAddr with 'ifconfig' on eth0. Additio
 
     hostnamectl set-hostname lw-dc01
 
-Remove docker packages from the photon os instance
+Remove docker packages from the photon os instance.
 Run following commands to remove docker from the vm instance. 
 
       # systemctl stop docker 
