@@ -3,6 +3,7 @@
     - [Lightwave 1.2](https://github.com/vmware/lightwave/wiki/Release-Notes-1.2)
   - [FAQ](https://github.com/vmware/lightwave/wiki/Frequently-Asked-Questions)
   - [Build Lightwave](https://github.com/vmware/lightwave/blob/dev/BUILD.MD)
+  - [Lightwave on major Linux distros](https://github.com/vmware/lightwave/wiki/distro)
   - [Components](https://github.com/vmware/lightwave/wiki/Components.md)
     - [Directory](https://github.com/vmware/lightwave/wiki/Component-Directory)
     - [DNS](https://github.com/vmware/lightwave/wiki/Component-Dns)
