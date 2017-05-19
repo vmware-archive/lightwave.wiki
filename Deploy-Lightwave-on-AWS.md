@@ -4,7 +4,7 @@
 
 2. Launch a PhotonOS instance
 
-Go to your EC2 web console, click 'AMIs' and browse to your PhotonOS AMI, right click to choose launch instance from where we will set up lightwave domain with first domain controller, i.e. 'lightwave-dc01' and subsequent domain replica, i.e. 'lightwave-dc02' etc. The 't2.small' should be sufficient to run lightwave domain controller. 
+Select US West (Oregon) zone. Go to your EC2 web console, click 'AMIs' and browse to your PhotonOS AMI, right click to choose launch instance from where we will set up lightwave domain with first domain controller, i.e. 'lightwave-dc01' and subsequent domain replica, i.e. 'lightwave-dc02' etc. The 't2.small' should be sufficient to run lightwave domain controller. 
 
 3. Set firewall rules for your instance
 
@@ -24,6 +24,7 @@ Once logged in, run the following command to open all needed protocols/ports.
     echo "iptables -I INPUT -p tcp --dport 636 -j ACCEPT" >> /etc/systemd/scripts/iptables
     echo "iptables -I INPUT -p tcp --dport 2012 -j ACCEPT" >> /etc/systemd/scripts/iptables
     echo "iptables -I INPUT -p tcp --dport 2014 -j ACCEPT" >> /etc/systemd/scripts/iptables
+    echo "iptables -I INPUT -p tcp --dport 2015 -j ACCEPT" >> /etc/systemd/scripts/iptables
     echo "iptables -I INPUT -p tcp --dport 2020 -j ACCEPT" >> /etc/systemd/scripts/iptables
 
 This can also be done through AWS web console by configuring 'security groups' such as 
@@ -52,7 +53,7 @@ Connect to your instance via ssh, update your hosts file '/etc/hosts/' to append
 
 You should be able to retrieve your host IpAddr with 'ifconfig' on eth0. Additionally run:
 
-    hostnamectl set-hostname --static lw-dc01
+    hostnamectl set-hostname lw-dc01
 
 5. Configure the host to use the first lightwave as its DNS
 
