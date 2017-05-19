@@ -1,12 +1,12 @@
 # With Photon OS
 
-##1. Upload PhotonOS-EBS backed AMI image to your AWS EC2
+## 1. Upload PhotonOS-EBS backed AMI image to your AWS EC2
 
-##2. Launch a PhotonOS instance
+## 2. Launch a PhotonOS instance
 
 Select US West (Oregon) zone. Go to your EC2 web console, click 'AMIs' and browse to your PhotonOS AMI, right click to choose launch instance from where we will set up lightwave domain with first domain controller, i.e. 'lightwave-dc01' and subsequent domain replica, i.e. 'lightwave-dc02' etc. The 't2.small' should be sufficient to run lightwave domain controller. 
 
-##3. Set firewall rules for your instance
+## 3. Set firewall rules for your instance
 
 Go to 'instances' and find the Photon instance we just launched in step 2. Right-click to show 'connect'. You will need set up ssh key the first time you establish ssh connection to your instance running in AWS. Subsequently you can choose to use an existing key when launching VM. A typical ssh command to connect to AWS instance is
 
@@ -45,7 +45,7 @@ This can also be done through AWS web console by configuring 'security groups' s
     53	tcp	0.0.0.0/0	✔
     88	udp	0.0.0.0/0	✔
 
-##4. Set hostname for your lightwave instance
+## 4. Set hostname for your lightwave instance
 
 Connect to your instance via ssh, update your hosts file '/etc/hosts/' to append
     
@@ -55,7 +55,7 @@ You should be able to retrieve your host IpAddr with 'ifconfig' on eth0. Additio
 
     hostnamectl set-hostname lw-dc01
 
-##5. Configure the host to use the first lightwave as its DNS
+## 5. Configure the host to use the first lightwave as its DNS
 
     * vi /etc/systemd/network/10-dhcp-en.network
 
@@ -70,7 +70,7 @@ In the section of [Network] append:
 
 to allow network/hostname configuration take effect on your VM instance.
 
-##6. Install lightwave
+## 6. Install lightwave
 
 Connect to your VM instance via ssh
 
@@ -78,15 +78,15 @@ Connect to your VM instance via ssh
     tdnf install -y commons-daemon-1.0.15-8.ph1 openjre-1.8.0.112 apache-tomcat-8.5.8 (Require a specific version of 3rd dependency will be fixed in future lightwave server release)
     tdnf install -y vmware-lightwave-server-1.2.0
 
-##7. Promote your first lightwave domain controller
+## 7. Promote your first lightwave domain controller
 
     /opt/vmware/bin/configure-lightwave-server --domain <domain name> --password <password>
 
-##8. Deploy 2nd lightwave instance joining to lightwave domain
+## 8. Deploy 2nd lightwave instance joining to lightwave domain
 
 Repeat Step 2, 3, 4, 5 and 6 where we install and configure another instance. 
 
-##9. Promote your second lightwave domain controller
+## 9. Promote your second lightwave domain controller
     
     * /opt/vmware/bin/configure-lightwave-server --domain <domain name>  --password <password> --server <1st_lightwave_server_fqdn>
 
