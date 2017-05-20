@@ -1,10 +1,10 @@
 # Prerequisites
 
-You will need several packages to build lightwave. Use the following set of commands
+You will need several packages to build lightwave. Use the following set of commands:
 
-* sudo su
-* apt-get install devscripts
-* apt-get install ant
+    sudo su
+    apt-get install devscripts
+    apt-get install ant
 * apt-get install maven
 * apt-get install tomcat8
 * apt-get install default-jdk
@@ -28,3 +28,30 @@ You will need several packages to build lightwave. Use the following set of comm
 * apt-get install openjdk-8-jre
 * apt-get install haveged
 * apt-get install libsasl2-dev
+
+After these packages are installed, you need to navigate to the lightwave folder and run the following command:
+* autoreconf –vif (you will need the configuration files for this)
+
+Get likewise-open and likewise-open-dev packages and put them in the lightwave directory
+* wget https://vmware.bintray.com/lightwave-ubuntu/pool/l/lightwave/libsasl2-modules_2.1.27~101-g0780600+dfsg-2ubuntu1_amd64.deb
+* wget https://vmware.bintray.com/lightwave-ubuntu/pool/l/lightwave/likewise-open_6.2.11-0_amd64.deb
+* dpkg -i likewise-open_6.2.11-0_amd64.deb
+* dpkg --force-all -i likewise-open-dev_6.2.11-0_amd64.deb(OPTIONAL: only if likewise-open-dev package is needed)
+
+Check lwsmd service as below: 
+* cd /etc/systemd/system
+* ln -s /lib/systemd/system/lwsmd.service
+* service lwsmd status
+Then typing:
+* service lwsmd start
+should start it up 
+
+Now, you have the required packages. 
+Proceed to build as follows:
+* cd lightwave/build/package
+* debuild –us –uc –b
+
+Debugging:
+If you run into issues at any point:
+To download and install missing dependencies use
+   sudo apt-get -f install
