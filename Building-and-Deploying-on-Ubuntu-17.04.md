@@ -51,6 +51,8 @@ Then typing:
 
 should start it up 
 
+# Build
+
 Now, you have the required packages. 
 
 Proceed to build as follows:
