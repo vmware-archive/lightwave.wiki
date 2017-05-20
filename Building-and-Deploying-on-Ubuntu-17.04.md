@@ -60,7 +60,7 @@ Proceed to build as follows:
     cd lightwave/build/package
     debuild –us –uc –b
 
-Debugging:
+# Debugging
 
 If you run into issues at any point:
 
