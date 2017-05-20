@@ -46,7 +46,9 @@ Check lwsmd service as below:
     ln -s /lib/systemd/system/lwsmd.service
     service lwsmd status
 Then typing:
-     service lwsmd start
+     
+    service lwsmd start
+
 should start it up 
 
 Now, you have the required packages. 
