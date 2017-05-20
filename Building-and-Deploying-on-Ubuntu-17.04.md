@@ -62,4 +62,4 @@ If you run into issues at any point:
 
 To download and install missing dependencies use
 
-   sudo apt-get -f install
+    sudo apt-get -f install
