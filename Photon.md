@@ -1,4 +1,4 @@
-#Buiding lightwave on Photon OS
+# Buiding lightwave on Photon OS
 
 ## Prepare a photon VM
 * Full install from Photon 1.0 GA iso (Choose "Photon Full" install option) Published publicly on Bintray at https://bintray.com/artifact/download/vmware/photon/photon-1.0-13c08b6.iso
