@@ -12,3 +12,27 @@ You need to have following dependancies installed on the Ubuntu system to  build
 ### Install Java JDK and support libraries
     apt-get install devscripts ant maven tomcat8 default-jdk openjdk-8-jre ant-contrib 
 
+## Download and install likewise-open dev package 
+
+    wget https://vmware.bintray.com/lightwave-ubuntu/pool/l/lightwave/likewise-open_6.2.11-0_amd64.deb
+    wget https://vmware.bintray.com/lightwave-ubuntu/pool/l/lightwave/likewise-open-dev_6.2.11-0_amd64.deb
+    dpkg --force-all -i likewise-open-dev_6.2.11-0_amd64.deb 
+
+## Get Lightwave source 
+
+   git clone git@github.com:vmware/lightwave.git
+   cd lightwave/build
+   ./build_ubuntu.sh
+
+   This will perform configure and make the sources, you can use "make" to do subsequent incremental builds
+
+## Build ubuntu packages 
+
+   cd ~/lightwave/build/package
+   debuild –us –uc –b
+
+This will create debian packages in the build folder.
+
+   
+
+   
