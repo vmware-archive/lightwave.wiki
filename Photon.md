@@ -24,7 +24,7 @@ Note that the related Java components have to be installed as a one line tdnf ca
 Check latest depdenency versions under https://github.com/vmware/lightwave/blob/dev/support/docker/Dockerfile
 
 ## Run build
-    git clone ssh://LDAP-USERNAME@code.pslabs.eng.vmware.com:29418/lightwave
+    git clone git@github.com:vmware/lightwave.git
     cd lightwave
     make
 
