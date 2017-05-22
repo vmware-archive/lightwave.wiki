@@ -4,6 +4,7 @@
   - [FAQ](https://github.com/vmware/lightwave/wiki/Frequently-Asked-Questions)
   - [Build Lightwave](https://github.com/vmware/lightwave/blob/dev/BUILD.MD)
   - [Lightwave on major Linux distros](https://github.com/vmware/lightwave/wiki/distro)
+    - [Photon](https://github.com/vmware/lightwave/wiki/Photon)
     - [Ubuntu](https://github.com/vmware/lightwave/wiki/ubuntu)
     - [Fedora](https://github.com/vmware/lightwave/wiki/fedora)
   - [Components](https://github.com/vmware/lightwave/wiki/Components.md)
