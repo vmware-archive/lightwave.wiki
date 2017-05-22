@@ -20,16 +20,16 @@ You need to have following dependancies installed on the Ubuntu system to  build
 
 ## Get Lightwave source 
 
-   git clone git@github.com:vmware/lightwave.git
-   cd lightwave/build
-   ./build_ubuntu.sh
+    git clone git@github.com:vmware/lightwave.git
+    cd lightwave/build
+    ./build_ubuntu.sh
 
-   This will perform configure and make the sources, you can use "make" to do subsequent incremental builds
+This will perform configure and make the sources, you can use "make" to do subsequent incremental builds
 
 ## Build ubuntu packages 
 
-   cd ~/lightwave/build/package
-   debuild –us –uc –b
+    cd ~/lightwave/build/package
+    debuild –us –uc –b
 
 This will create debian packages in the build folder.
 
