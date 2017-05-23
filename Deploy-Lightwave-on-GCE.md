@@ -26,13 +26,15 @@ Browse to 'Compute Engine' -> 'VM instances' -> 'CREATE INSTANCE', from where we
 
 You should be able to choose '1G' memory, and make sure you choose 'customer image' and browse to your project and choose the PhotonOS image you uploaded in step 2. Click to enable 'http/https'.
 
-Set the following in the startup script section
-
-    hostname $(curl --silent http://metadata.google.internal/computeMetadata/v1/instance/attributes/hostname" -H     "Metadata-Flavor: Google")
+## 4. Set the hostname for the instance
 
 Next, click on the VM instance launched in step 3 and click 'edit' and browse to "Custom metadata" and add two properties:
 
     hostname = FQDN of your host, for instance, "lw-dc01.photon.local' 
+
+Set the following in the startup script section
+
+    hostname $(curl --silent http://metadata.google.internal/computeMetadata/v1/instance/attributes/hostname" -H     "Metadata-Flavor: Google")
 
 ## 5. Configure your instance with the right hostname
 
@@ -103,12 +105,47 @@ You can choose to bring up more lightwave domain controllers in the same lightwa
 # With Ubuntu
 
 ## Configure the firewall
-Follow the photon step 1 of Photon with photon to configure the firewall
+Follow the step 1 of Photon OS installation as mentioned above to configure the firewall
 
-## Prepare the host image using Ubuntu 17.04 
+## Prepare the host image using Ubuntu 17.04
+On the Google Cloud Storage platform, browse to 'Compute Engine' -> 'VM instances' -> 'CREATE INSTANCE', from where we will set up lightwave domain with first domain controller, i.e. 'lightwave-dc01' and subsequent domain replica, i.e. 'lightwave-dc02' etc. 
 
-## Set the hostname using step 4 of Photon installation 
+You should be able to choose '1G' memory, and make sure you choose 'Ubuntu 17.04' under boot disk option. Click to enable 'http/https'.
+
+## Set the hostname for the instance
+Follow the step 4 of the Photon OS installation as mentioned above to set the hostname and startup script
+
+## Install the following dependencies
+SSH into the instance created and install the following packages
+
+    sudo apt-get install -y tomcat8 libboost-all-dev openjdk-8-jre haveged libsasl2-modules-gssapi-mit libsasl2-modules-ldap libgss3
 
 ## Download Ubuntu packages for lightwave and cyrus_sasl packages from vmware bintray
+The packages can be downloaded from the bin tray as follows:
 
-## Promote the host instance as a domain controlle  
+    $ wget https://vmware.bintray.com/lightwave-ubuntu/pool/l/lightwave/libsasl2-modules_2.1.27~101-g0780600+dfsg-2ubuntu1_amd64.deb   
+    $ wget https://vmware.bintray.com/lightwave-ubuntu/pool/l/lightwave/lightwave-client_1.3.0-0_amd64.deb   
+    $ wget https://vmware.bintray.com/lightwave-ubuntu/pool/l/lightwave/lightwave-server_1.3.0-0_amd64.deb   
+    $ wget https://vmware.bintray.com/lightwave-ubuntu/pool/l/lightwave/likewise-open_6.2.11-0_amd64.deb
+
+## Install likewise and lightwave packages
+
+    sudo dpkg -i likewise-open_6.2.11-0_amd64.deb
+    sudo dpkg -i libsasl2-modules_2.1.27~101-g0780600+dfsg-2ubuntu1_amd64.deb
+    sudo dpkg -i lightwave-client_1.3.0-0_amd64.deb
+    sudo dpkg -i lightwave-server_1.3.0-0_amd64.deb
+
+## Configure your instance with the right hostname
+Follow step 5 of the photon OS installation to do this. The docker steps mentioned in the installation need not be performed.
+ 
+## Promote the host instance as a domain controller
+  
+    /opt/vmware/bin/ic-promote --domain <domain name> --password <password>
+
+Make sure that the VM is promoted using:
+
+    /opt/vmware/bin/domainjoin info
+
+Make sure the services are running:
+
+    /opt/likewise/bin/lwsm list
