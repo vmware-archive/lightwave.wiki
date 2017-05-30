@@ -16,6 +16,7 @@ You need to have following dependancies installed on the Ubuntu system to  build
 
     wget https://vmware.bintray.com/lightwave-ubuntu/pool/l/lightwave/likewise-open_6.2.11-0_amd64.deb
     wget https://vmware.bintray.com/lightwave-ubuntu/pool/l/lightwave/likewise-open-dev_6.2.11-0_amd64.deb
+    dpkg --force-all -i likewise-open_6.2.11-0_amd64.deb
     dpkg --force-all -i likewise-open-dev_6.2.11-0_amd64.deb 
 
 ## Get Lightwave source 
