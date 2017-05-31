@@ -131,8 +131,8 @@ The packages can be downloaded from the bin tray as follows:
 
 ## 6. Install likewise and lightwave packages
 
-    sudo dpkg -i likewise-open_6.2.11-0_amd64.deb
     sudo dpkg -i libsasl2-modules_2.1.27~101-g0780600+dfsg-2ubuntu1_amd64.deb
+    sudo dpkg -i likewise-open_6.2.11-0_amd64.deb
     sudo dpkg -i lightwave-client_1.3.0-0_amd64.deb
     sudo dpkg -i lightwave-server_1.3.0-0_amd64.deb
 
