@@ -74,7 +74,7 @@ In the section of [Network] append:
 
 **Make sure you run**
 
-    systemctl restart systemd-networkd; systemctl restart systems-resolved
+    systemctl restart systemd-networkd; systemctl restart systemd-resolved
 
 to allow network/hostname configuration take effect on your VM instance.
 
