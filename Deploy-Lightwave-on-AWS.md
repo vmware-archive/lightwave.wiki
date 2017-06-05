@@ -47,7 +47,7 @@ This can also be done through AWS web console by configuring 'security groups' s
 
 ## 4. Set hostname for your lightwave instance
 
-Connect to your instance via ssh, update your hosts file '/etc/hosts/' to append
+Connect to your instance via ssh, update your hosts file '/etc/hosts/' to append as mentioned below; 172.31.1.242 is the private IP address of the AWS instance, lw-dc01 can be any host name, preferably instance name.
     
     172.31.1.242 lw-dc01.lightwave.local lw-dc01
 
@@ -69,7 +69,7 @@ Run following commands to remove docker from the vm instance.
 
 In the section of [Network] append:
 
-    DNS=172.31.5.222 //This is the IPAddr of first lightwave instance
+    DNS=172.31.5.222 //This is the private IPAddr of first lightwave instance
     Domains=lightwave.local //This is the lightwave domain name we intend to set up
 
 **Make sure you run**
