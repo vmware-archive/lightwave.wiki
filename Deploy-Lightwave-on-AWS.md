@@ -84,7 +84,7 @@ Connect to your VM instance via ssh
 
     tdnf makecache
 
-    (Require a specific version of 3rd dependency will be fixed in future lightwave server release)
+(Require a specific version of 3rd dependency will be fixed in future lightwave server release)
     tdnf install -y commons-daemon-1.0.15-8.ph1 openjre-1.8.0.112 apache-tomcat-8.5.8 
 
     tdnf install -y vmware-lightwave-server-1.2.0
