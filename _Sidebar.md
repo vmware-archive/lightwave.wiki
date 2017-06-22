@@ -28,7 +28,7 @@
     - [Networking](https://github.com/vmware/lightwave/wiki/Configuration-Networking)
     - [Lightwave Container](https://github.com/vmware/lightwave/wiki/Lightwave-Container)
   - [Tools](Tools)
-    - [Window Desktop tools(MMC)](https://github.com/vmware/lightwave/wiki/MMC-Tools)
+    - [Window Desktop tools(MMC)](https://github.com/vmware/lightwave/blob/dev/tools/win/README.md)
     - [Directory](https://github.com/vmware/lightwave/wiki/Directory-Tools)
     - [DNS](https://github.com/vmware/lightwave/wiki/Tools-Dns.md)
     - [Certificate Authority](https://github.com/vmware/lightwave/wiki/Tools-CA.md)
