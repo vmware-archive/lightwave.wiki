@@ -17,7 +17,6 @@
     tdnf install -y apache-tomcat
     tdnf install -y apache-maven
     tdnf install -y ant-contrib-1.0b3-8.ph1.noarch
-    tdnf install -y jaxws-ri-2.2.10-2.ph1
     tdnf install -y apache-ant
     tdnf install -y likewise-open-devel-6.2.11
     tdnf install -y boost-devel-1.60.0
