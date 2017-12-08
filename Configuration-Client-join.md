@@ -1,9 +1,27 @@
-This will join a machine with Lightwave client binaries installed to a promoted Lightwave server.
-Verify your networking configuration! The client MUST have a valid hostname set up and be able to reach the server. 
+Joining a (Client) System to the Lightwave (Identity) Domain creates a Computer/Machine Security Account for it (in the Identity Domain).
 
-* Does "hostname -f" return a valid fully qualified hostname (e.g. client01.domain.com)? 
-* Can you ping the server machine you are trying to join using its hostname? 
+The following command helps join the client system to Lightwave.
 
-If so you are ready to join. See "Configure networking" below on how to set up the client's DNS.
+    /opt/vmware/bin/ic-join join --domain   <lightwave domain name>
+                                [--site     <sitename>]
+                                [--password <password>]
 
-    /opt/vmware/bin/domainjoin join yourdomain.com --password <password>  [--username Administrator@yourdomain.com]
+    Example:
+        /opt/vmware/bin/ic-join join --domain lightwave.local --site Bellevue --password 'MySecret123$'
+
+Pre-requisites
+
+* Verify your networking configuration! The client MUST have a valid hostname set up and be able to reach the server.
+    * Does "hostname -f" return a valid fully qualified hostname (e.g. client01.domain.com)? 
+    * Can you ping the server machine you are trying to join using its hostname?
+
+Further commands required to configure Lightwave integration with PAM and NSSWITCH
+
+    * Provide precedence to Lightwave Directory Provider in Likewise Authentication stack
+        /opt/likewise/bin/lwregshell set_value '[HKEY_THIS_MACHINE\Services\lsass\Pa    rameters\Providers]' "LoadOrder" "ActiveDirectory" "VmDir" "Local"
+    * Restart identity service
+        /opt/likewise/bin/lwsm restart lsass
+    * Configure integration with NSSWITCH
+        /opt/likewise/bin/domainjoin-cli configure --enable nsswitch
+    * Configure integration with PAM
+        /opt/likewise/bin/domainjoin-cli configure --enable pam
