@@ -9,13 +9,13 @@ The following command helps join the client system to Lightwave.
     Example:
         /opt/vmware/bin/ic-join join --domain lightwave.local --site Bellevue --password 'MySecret123$'
 
-Pre-requisites
+## Pre-requisites
 
-* Verify your networking configuration! The client MUST have a valid hostname set up and be able to reach the server.
+* Verify your [networking configuration](https://github.com/vmware/lightwave/wiki/Configuration-Networking)! The client MUST have a valid hostname set up and be able to reach the server.
     * Does "hostname -f" return a valid fully qualified hostname (e.g. client01.domain.com)? 
     * Can you ping the server machine you are trying to join using its hostname?
 
-Further commands required to configure Lightwave integration with PAM and NSSWITCH
+## Further commands required to configure Lightwave integration with PAM and NSSWITCH
 
     * Provide precedence to Lightwave Directory Provider in Likewise Authentication stack
         /opt/likewise/bin/lwregshell set_value '[HKEY_THIS_MACHINE\Services\lsass\Pa    rameters\Providers]' "LoadOrder" "ActiveDirectory" "VmDir" "Local"
