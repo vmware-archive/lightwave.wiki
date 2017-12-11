@@ -27,42 +27,9 @@ This is the simplest way to install the dependencies, but will only work for rel
 
 2. Server
 Install the server binaries.
-    * tdnf install -y vmware-lightwave-server
+    * tdnf install -y lightwave
 
 3. Client
-Install the server binaries.
-    * tdnf install -y vmware-lightwave-clients
-
-### Install RPM and dependencies
-If you need to manually install an sandbox or beta build that came in the form of *.rpm files, follow these steps.
-* tdnf install -y likewise-open
-* tdnf install -y apache-tomcat
-* tdnf install -y commons-daemon (Tomcat and Apache Commons are needed for server role's Java SSO components)
-
-Download the Lightwave RPMs to current directory.
-
-* rpm -i *.rpm
-(the above will install all rpms for the client, server or developer role - see below for individual RPM install instructions)
-
-#### For server:
-* rpm -i vmware-directory-client-*.rpm
-* rpm -i vmware-directory-6*.rpm
-* rpm -i vmware-dns-client-*.rpm
-* rpm -i vmware-dns-6*.rpm
-* rpm -i vmware-afd-client-*.rpm
-* rpm -i vmware-afd-6*.rpm
-* rpm -i vmware-ca-client-*.rpm
-* rpm -i vmware-ca-6*.rpm
-* rpm -i vmware-sts-client-*.rpm
-* rpm -i vmware-sts-6*.rpm
-* rpm -i vmware-ic-config-*.rpm
-
-#### For client only:
-* rpm -i vmware-directory-client-*.rpm
-* rpm -i vmware-dns-client-*.rpm
-* rpm -i vmware-afd-client-*.rpm
-* rpm -i vmware-afd-6*.rpm
-* rpm -i vmware-ca-client-*.rpm
-* rpm -i vmware-sts-client-*.rpm
-* rpm -i vmware-ic-config-*.rpm
+Install the client binaries.
+    * tdnf install -y lightwave-client
 
