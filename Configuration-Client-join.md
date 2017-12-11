@@ -16,8 +16,8 @@ The following command helps join the client system to Lightwave.
     * Can you ping the server machine you are trying to join using its hostname?
     * The client needs to access the SRV records for the domain setup in the DNS service running on the Lightwave Servers.
         * Note: One way to achieve this is as follows.
-            1 Add any DNS forwarders to the DNS service running on the Lightwave Servers
-            1 Configure the client system to use the Lightwave Server as its DNS server
+            1. Add any DNS forwarders to the DNS service running on the Lightwave Servers
+            1. Configure the client system to use the Lightwave Server as its DNS server
 
 ## Further commands required to configure Lightwave integration with PAM and NSSWITCH
 
