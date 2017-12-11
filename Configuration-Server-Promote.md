@@ -8,6 +8,8 @@ Note: before running promotion, make sure your server has a valid FQDN for a hos
 If this isn't working try adding a similar line to your /etc/hosts file:
 
     203.0.113.1   photon-server.yourdomain.com photon-server
+
+Ensure that you can _ping localhost_ successfully from within the server host. This might require an entry for "127.0.0.1 localhost" in /etc/hosts.
  
 ## First Node:
 If this is the first machine you want to bring up in your domain.
