@@ -3,6 +3,7 @@
 ## Certificate Management
 
 * [How to generate a Certificate issued by the Lightwave CA?](how-to-generate-cert-issued-by-lightwave-ca)
+* [How to change the SSL cert on Lightwave DC to include IP Address as SAN?](how-to-replace-ssl-cert-with-ip-address-as-san)
 
 ## DNS Management
 
