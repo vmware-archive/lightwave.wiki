@@ -17,6 +17,28 @@ showUsage()
     echo "                    [-p <password>]"
 }
 
+getEncodedValue()
+{
+  local string="${1}"
+  local strlen=${#string}
+  local encoded=""
+  local pos c o
+
+  for (( pos=0 ; pos<strlen ; pos++ )); do
+     c=${string:$pos:1}
+     case "$c" in
+        [-_.~a-zA-Z0-9] )
+            o="${c}"
+            ;;
+        * )
+            printf -v o '%%%02x' "'$c'"
+            ;;
+     esac
+     encoded+="${o}"
+  done
+  echo "${encoded}"
+}
+
 while getopts s:d:u:p: o
 do
     case "$o" in
@@ -62,9 +84,10 @@ if [ -z "$LW_PASSWORD" ]; then
     stty echo
 fi
 
+LW_PASSWORD_ENCODED=$(getEncodedValue $LW_PASSWORD)
+
 curl -k \
-     -sS \
-     -d "grant_type=password&username=$LW_USER@$LW_DOMAIN&password=$LW_PASSWORD&scope=openid+rs_vmdir+rs_admin_server" \
+     -d "grant_type=password&username=$LW_USER@$LW_DOMAIN&password=$LW_PASSWORD_ENCODED&scope=openid+rs_vmdir+rs_admin_server" \
      https://$LW_SERVER/openidconnect/token/$LW_DOMAIN \
      -o $CRED_CACHE_PATH
 
