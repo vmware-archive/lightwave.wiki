@@ -35,3 +35,6 @@
     - [Secure Token Server](https://github.com/vmware/lightwave/wiki/Tools-STS.md)
     - [Keystore](https://github.com/vmware/lightwave/wiki/Tools-KeyStore.md)
   - [HOW-TO](https://github.com/vmware/lightwave/wiki/HowTo)
+    - [Certificate Management](https://github.com/vmware/lightwave/wiki/HowTo#certificate-management)
+    - [DNS Management](https://github.com/vmware/lightwave/wiki/HowTo#dns-management)
+    - [OIDC Client Management](https://github.com/vmware/lightwave/wiki/HowTo#oidc-client-management)
